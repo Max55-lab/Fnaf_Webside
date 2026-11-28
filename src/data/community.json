@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-11-28T15:05:06.881Z",
+  "generatedAt": "2026-11-28T23:23:21.439Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540094,
+    "edits": 3540103,
     "activeUsers": 165,
     "images": 46271
   },
   "items": [
+    {
+      "id": "3581747",
+      "title": "Film Reels",
+      "type": "edit",
+      "user": "Friedrich13",
+      "comment": "",
+      "timestamp": "2026-11-28T23:04:32Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Film_Reels",
+      "summary": "Film Reels are a set of collectables in Five Nights at Freddy's: Secret of the Mimic, appearing throughout Murray's Costume Manor and the Inventor's House.",
+      "tag": "Film",
+      "ai": false
+    },
+    {
+      "id": "3581746",
+      "title": "Area 3 (FNaF World: HE)",
+      "type": "edit",
+      "user": "GabrielsAdvent",
+      "comment": "Fixed minor spelling and grammar mistakes",
+      "timestamp": "2026-11-28T18:42:27Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Area_3_(FNaF_World%3A_HE)",
+      "summary": "The contents of this article or section are from a non-canon source, and thus, have no bearing on the official lore of the series.",
+      "tag": "Lore",
+      "ai": false
+    },
+    {
+      "id": "3581745",
+      "title": "Minor Characters (Interactive Novel)",
+      "type": "edit",
+      "user": "LovedCamel632",
+      "comment": "Fixed a minor spelling mistake.",
+      "timestamp": "2026-11-28T16:51:06Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Minor_Characters_(Interactive_Novel)",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581742",
+      "title": "Chipper (disambiguation)",
+      "type": "edit",
+      "user": "NagisaKinnie",
+      "comment": "",
+      "timestamp": "2026-11-28T16:34:50Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chipper_(disambiguation)",
+      "summary": "This article is a disambiguation page for Chipper (disambiguation).  The following is a list of links to pages that might share the same title.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3581739",
+      "title": "The Office",
+      "type": "edit",
+      "user": "BeautifulElk543",
+      "comment": "",
+      "timestamp": "2026-11-28T16:25:31Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Office",
+      "summary": "The Office is a location in Freddy Fazbear's Pizza and the central location in Five Nights at Freddy's.  The Office is the only room that the player and Golden Freddy inhabit.",
+      "tag": "Location",
+      "ai": false
+    },
     {
       "id": "3581738",
       "title": "Shadow Animatronics",
@@ -91,66 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_1%3A_The_Silver_Eyes",
       "summary": "Five Nights at Freddy's #1: The Silver Eyes, commonly abbreviated to FNaF: TSE or just TSE, is a horror mystery novel written by Scott Cawthon and Kira Breed-Wrisley and initially self-published by Scott Cawthon on December 17…",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581719",
-      "title": "Gregory",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-28T05:18:07Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
-      "summary": "Gregory is the main protagonist of Five Nights at Freddy's: Security Breach and a major character of its DLC expansion RUIN.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3581711",
-      "title": "The Cat",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "",
-      "timestamp": "2026-11-27T22:30:43Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Cat",
-      "summary": "Candy the Cat, also known as The Cat, is the titular secondary antagonist of the Five Nights at Candy's series, acting as the secondary antagonist in Five Nights at Candy's 2 and a major character in Five Nights at Candy's 3.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581710",
-      "title": "The Rat",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "",
-      "timestamp": "2026-11-27T22:29:41Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Rat",
-      "summary": "The Rat, also known as RAT, is the main antagonist of the Five Nights at Candy's series, acting as the main antagonist of Five Nights at Candy's and Five Nights at Candy's 2.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581703",
-      "title": "Chester the Chimpanzee",
-      "type": "edit",
-      "user": "Christianmills9",
-      "comment": "",
-      "timestamp": "2026-11-27T19:05:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chester_the_Chimpanzee",
-      "summary": "Chester the Chimpanzee is a major antagonist in Five Nights at Candy's and Five Nights at Candy's 2.  He is one of the four Classic animatronics of Candy's Burgers & Fries, and acts as a banjoist on his own stage.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581698",
-      "title": "Old Candy",
-      "type": "edit",
-      "user": "Christianmills9",
-      "comment": "",
-      "timestamp": "2026-11-27T18:24:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Candy",
-      "summary": "Old Candy is the name given to the original model of Candy the Cat, who is an antagonist in Five Nights at Candy's.  Being the previous mascot for Candy's Burgers & Fries along with Blank, Old Candy was discarded in the Parts &…",
-      "tag": "Wiki",
       "ai": false
     }
   ]
