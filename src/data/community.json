@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-11-29T15:05:47.331Z",
+  "generatedAt": "2026-11-29T23:43:03.134Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
-    "articles": 3084,
-    "edits": 3540166,
+    "articles": 3085,
+    "edits": 3540179,
     "activeUsers": 164,
-    "images": 46271
+    "images": 46272
   },
   "items": [
+    {
+      "id": "3581821",
+      "title": "The Penguin/History",
+      "type": "edit",
+      "user": "MixedC",
+      "comment": "Added AI table.",
+      "timestamp": "2026-11-29T23:25:48Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Penguin%2FHistory",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3581818",
+      "title": "FNAF 8 POOP UPDATE",
+      "type": "edit",
+      "user": "Michael Afton Fangirl",
+      "comment": "Adding categories",
+      "timestamp": "2026-11-29T22:45:20Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNAF_8_POOP_UPDATE",
+      "summary": "five nights at Freddy's 8 poop updates officially released on this update can now eat Freddy's poop Bonnie's poop chica's poop foxy's poop toy chicas poop toy Freddy's poop toy Bonnie's golden Freddy poop",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3581815",
+      "title": "Soundtrack (FW)",
+      "type": "edit",
+      "user": "RealZapp",
+      "comment": "Look at Snowpiercer and 8-bit travel and you'll see the edit",
+      "timestamp": "2026-11-29T21:22:54Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Soundtrack_(FW)",
+      "summary": "The soundtrack for FNaF World was composed by Leon Riskin of Ionics Music.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3581814",
+      "title": "Timeline (Tales from the Pizzaplex)",
+      "type": "edit",
+      "user": "Nukey689",
+      "comment": "/* Included Media */",
+      "timestamp": "2026-11-29T18:09:14Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Tales_from_the_Pizzaplex)",
+      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581813",
+      "title": "SquishMe",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "",
+      "timestamp": "2026-11-29T16:05:38Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/SquishMe",
+      "summary": "SquishMe are squishy toys based on the Five Nights at Freddy's characters, designed by the Japanese company Evolete and released by Just Toys Intl.  They were first released around 2017.",
+      "tag": "Merch",
+      "ai": false
+    },
     {
       "id": "3581810",
       "title": "Foxy.EXE",
@@ -90,66 +150,6 @@
       "timestamp": "2026-11-29T07:28:20Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_7%3A_Tiger_Rock",
       "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #7: Tiger Rock, commonly shortened to just Tales from the Pizzaplex #7 or Tiger Rock, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea Waggener and…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581798",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 6: Nexie",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:26:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_6%3A_Nexie",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #6: Nexie, commonly shortened to just Tales from the Pizzaplex #6 or Nexie, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea Waggener and published by…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581797",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 5: The Bobbiedots Conclusion",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:24:35Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_5%3A_The_Bobbiedots_Conclusion",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #5: The Bobbiedots Conclusion, commonly shortened to just Tales from the Pizzaplex #5 or The Bobbiedots Conclusion, is a horror anthology novel written by Scott Cawthon and Andrea…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581794",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 4: Submechanophobia",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:15:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_4%3A_Submechanophobia",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #4: Submechanophobia, commonly shortened to just Tales from the Pizzaplex #4 or Submechanophobia, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581793",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 3: Somniphobia",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:15:39Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_3%3A_Somniphobia",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #3: Somniphobia, commonly shortened to just Tales from the Pizzaplex #3 or Somniphobia, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea Waggener and…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581782",
-      "title": "Five Nights at Freddy's: Fazbear Frights Graphic Novel Collection Vol. 5",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T05:35:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_Graphic_Novel_Collection_Vol._5",
-      "summary": "Five Nights at Freddy's: Fazbear Frights Graphic Novel Collection Vol.  5 is a horror anthology graphic novel adaptation of Fazbear Frights stories, originally written by Scott Cawthon, Elley Cooper, and Andrea Waggener, adapted…",
       "tag": "Book",
       "ai": false
     }
