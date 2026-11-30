@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-11-29T23:43:03.134Z",
+  "generatedAt": "2026-11-30T06:19:44.570Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
-    "articles": 3085,
-    "edits": 3540179,
+    "articles": 3084,
+    "edits": 3540187,
     "activeUsers": 164,
     "images": 46272
   },
   "items": [
+    {
+      "id": "3581830",
+      "title": "Five Nights at Freddy's Interactive Novel 0: VIP",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-11-30T01:40:59Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Interactive_Novel_0%3A_VIP",
+      "summary": "Five Nights at Freddy's Interactive Novel #0: VIP, commonly shortened to Interactive Novel #0: VIP or just VIP, is a Choose Your Own Adventure horror novel written by Scott Cawthon and Eugene Myers and published by Scholastic…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581829",
+      "title": "Bonnie's Diary",
+      "type": "edit",
+      "user": "ProfFazbear",
+      "comment": "",
+      "timestamp": "2026-11-30T01:19:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie's_Diary",
+      "summary": "Bonnie's Diary is one of the main rewards and storytelling devices of myPOPGOES.  The diary consists of several character profiles of the POPGOES Band by Bonnie Glade as well as normal journal entries from throughout Bonnie's…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3581828",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-11-29T23:59:49Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581827",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 3",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-11-29T23:57:31Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._3",
+      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  3 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon, Kelly Parra, and Andrea…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581826",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 2",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-11-29T23:55:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._2",
+      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  2 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon, Kelly Parra, and Andrea…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581825",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 1",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-11-29T23:53:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._1",
+      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  1 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon and Andrea Waggener…",
+      "tag": "Book",
+      "ai": false
+    },
     {
       "id": "3581821",
       "title": "The Penguin/History",
@@ -19,18 +91,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Penguin%2FHistory",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581818",
-      "title": "FNAF 8 POOP UPDATE",
-      "type": "edit",
-      "user": "Michael Afton Fangirl",
-      "comment": "Adding categories",
-      "timestamp": "2026-11-29T22:45:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNAF_8_POOP_UPDATE",
-      "summary": "five nights at Freddy's 8 poop updates officially released on this update can now eat Freddy's poop Bonnie's poop chica's poop foxy's poop toy chicas poop toy Freddy's poop toy Bonnie's golden Freddy poop",
-      "tag": "Merch",
       "ai": false
     },
     {
@@ -91,66 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/One_Night_at_Flumpty's",
       "summary": "One Night at Flumpty's, abbreviated as ONaF, is a point-and-click Five Nights at Freddy's parody created by Jonochrome, featuring a cast of original cartoon characters.  It is the first installment of the One Night at Flumpty's…",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581803",
-      "title": "Memories",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:40:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Memories",
-      "summary": "Memories are collectable dolls in Five Nights at Freddy's: Help Wanted 2 that are required to get the secret Princess Quest IV ending.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3581802",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 2: HAPPS",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:30:45Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_2%3A_HAPPS",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #2: HAPPS, commonly shortened to just Tales from the Pizzaplex #2 or HAPPS, is a horror anthology novel written by Scott Cawthon, Elley Cooper, and Andrea Waggener and published…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581801",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 1: Lally's Game",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:30:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_1%3A_Lally's_Game",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #1: Lally's Game, commonly shortened to just Tales from the Pizzaplex #1 or Lally's Game, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea Waggener…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581800",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 8: B7-2",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:29:46Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_8%3A_B7-2",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #8: B7-2, commonly shortened to just Tales from the Pizzaplex #8 or B7-2, is a horror anthology novel written by Scott Cawthon, Andrea Waggener, and Kelly Parra and published by…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3581799",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex 7: Tiger Rock",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-11-29T07:28:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_7%3A_Tiger_Rock",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex #7: Tiger Rock, commonly shortened to just Tales from the Pizzaplex #7 or Tiger Rock, is a horror anthology novel written by Scott Cawthon, Kelly Parra, and Andrea Waggener and…",
-      "tag": "Book",
       "ai": false
     }
   ]
