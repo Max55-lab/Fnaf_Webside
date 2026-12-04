@@ -1,21 +1,69 @@
 {
-  "generatedAt": "2026-12-03T06:17:47.989Z",
+  "generatedAt": "2026-12-04T07:31:55.365Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540303,
-    "activeUsers": 166,
-    "images": 46279
+    "edits": 3540338,
+    "activeUsers": 165,
+    "images": 46281
   },
   "items": [
     {
-      "id": "3581951",
-      "title": "Funko POP!",
+      "id": "3581988",
+      "title": "S.T.A.F.F. Bots",
+      "type": "edit",
+      "user": "FredCat100",
+      "comment": "Undo revision [[Special:Diff/3546936|3546936]] by [[Special:Contributions/Callmejulius|Callmejulius]] ([[User talk:Callmejulius|talk]]) Chef Bot didn't realize Cassie's dad because it's the V.R. game, not the reality.",
+      "timestamp": "2026-12-04T00:13:15Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/S.T.A.F.F._Bots",
+      "summary": "The S. T.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3581984",
+      "title": "Bonnie the Rabbit",
       "type": "edit",
       "user": "ViolettSmith",
-      "comment": "/* Bitty POP! Bot */",
-      "timestamp": "2026-12-03T03:34:44Z",
+      "comment": "Undo revision [[Special:Diff/3546945|3546945]] by [[Special:Contributions/StoryJam|StoryJam]] ([[User talk:StoryJam|talk]]) Official, but not needed here.",
+      "timestamp": "2026-12-03T23:27:15Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit",
+      "summary": "Bonnie the Rabbit is one of the four original animatronics of Freddy Fazbear's Pizza and a major antagonist in the Five Nights at Freddy's series.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3581983",
+      "title": "Montgomery Gator",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3546944|3546944]] by [[Special:Contributions/HospitableHummingbird492|HospitableHummingbird492]] ([[User talk:HospitableHummingbird492|talk]])",
+      "timestamp": "2026-12-03T23:25:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Montgomery_Gator",
+      "summary": "Montgomery Gator, also known as Monty, is a glamrock animatronic who appears in Five Nights at Freddy's: Security Breach and RUIN as a major antagonist.  He is the bassist of the Glamrock band, having replaced Glamrock Bonnie…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3581978",
+      "title": "Glamrock Freddy",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3546941|3546941]] by [[Special:Contributions/HospitableHummingbird492|HospitableHummingbird492]] ([[User talk:HospitableHummingbird492|talk]])",
+      "timestamp": "2026-12-03T22:56:20Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Freddy",
+      "summary": "Glamrock Freddy, also known simply as Freddy Fazbear, is Freddy Fazbear's glamrock counterpart who appears in Five Nights at Freddy's: Security Breach as the titular deuteragonist and ally to Gregory.  He is the leader and mascot…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3581958",
+      "title": "Funko POP!",
+      "type": "edit",
+      "user": "Amazing Train",
+      "comment": "",
+      "timestamp": "2026-12-03T18:04:58Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Funko_POP!",
       "summary": "A list of collectible Funko POP!  figurines based on the Five Nights at Freddy's characters, designed by Funko Inc.",
       "tag": "Merch",
@@ -103,54 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Shadow_Freddy_(Film)",
       "summary": "Shadow Freddy is an extra suit featured in the 2023 film Five Nights at Freddy's.  He appears as a spare suit in the Parts & Service room and later contains the corpse of Maxine stuffed inside.",
       "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3581918",
-      "title": "Ignited Bonnie",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3546886|3546886]] by [[Special:Contributions/EliteMole035|EliteMole035]] ([[User talk:EliteMole035|talk]])",
-      "timestamp": "2026-12-02T15:24:13Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ignited_Bonnie",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581915",
-      "title": "Freddy Fazbear's Pizza",
-      "type": "edit",
-      "user": "Maciglota",
-      "comment": "",
-      "timestamp": "2026-12-02T09:59:47Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear's_Pizza",
-      "summary": "Freddy Fazbear's Pizza is the name of the entertainment restaurant chain that appears in the Five Nights at Freddy's franchise.",
-      "tag": "Location",
-      "ai": false
-    },
-    {
-      "id": "3581913",
-      "title": "Circus Baby's Pizza World",
-      "type": "edit",
-      "user": "Maciglota",
-      "comment": "",
-      "timestamp": "2026-12-02T09:46:36Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Circus_Baby's_Pizza_World",
-      "summary": "Circus Baby's Pizza World was a family entertainment and pizzeria restaurant and the unseen location in Five Nights at Freddy's: Sister Location.",
-      "tag": "Location",
-      "ai": false
-    },
-    {
-      "id": "3581911",
-      "title": "Internet Memes",
-      "type": "edit",
-      "user": "Hackerp000",
-      "comment": "/* Five Nights at Freddy's */",
-      "timestamp": "2026-12-02T05:32:56Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Internet_Memes",
-      "summary": "A scene with Five Nights at Freddy's memes, as seen from Dawko's St.  Jude charity livestream for Security Breach.",
-      "tag": "Game",
       "ai": false
     }
   ]
