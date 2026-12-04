@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-12-04T07:31:55.365Z",
+  "generatedAt": "2026-12-04T20:20:55.951Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540338,
+    "edits": 3540349,
     "activeUsers": 165,
-    "images": 46281
+    "images": 46282
   },
   "items": [
+    {
+      "id": "3582003",
+      "title": "Five Nights at Freddy's: Fazbear Frights (Series)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-04T20:16:00Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_(Series)",
+      "summary": "Five Nights at Freddy's: Fazbear Frights is an anthology series of mystery horror novels in the Five Nights at Freddy's franchise.  The books are written by Scott Cawthon with various authors and published by Scholastic Inc.",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3582002",
+      "title": "Five Nights at Freddy's (Franchise)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "/* ''Fazbear Frights'' */",
+      "timestamp": "2026-12-04T20:15:40Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
+      "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582001",
+      "title": "Pete Dinglewood",
+      "type": "edit",
+      "user": "The9thAgent",
+      "comment": "",
+      "timestamp": "2026-12-04T20:09:26Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Pete_Dinglewood",
+      "summary": "Pete Dinglewood is the main protagonist of Step Closer, the first story in the book of the same name.  He later briefly appears in the tenth Stitchwraith Stinger.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3581998",
+      "title": "Five Nights at Freddy's: Fazbear Frights 3: 1:35AM",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-04T18:04:12Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_3%3A_1%3A35AM",
+      "summary": "Five Nights at Freddy's: Fazbear Frights #3: 1:35AM, commonly shortened to just Fazbear Frights #3 or 1:35AM, is a horror anthology novel written by Scott Cawthon, Elley Cooper, and Andrea Waggener and published by Scholastic…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3581993",
+      "title": "Edwin Murray",
+      "type": "edit",
+      "user": "Dan1heman",
+      "comment": "Edwin's dialogue is made up of 4 speeches in distinctly different parts of the MCM location",
+      "timestamp": "2026-12-04T15:40:15Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Edwin_Murray",
+      "summary": "Edwin Murray is a supporting character in Five Nights at Freddy's: Secret of the Mimic, owner of Murray's Costume Manor and creator of The Mimic.  He is also the voice of Mr.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3581992",
+      "title": "William Afton (Film)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3546951|3546951]] by [[Special:Contributions/RCalde999|RCalde999]] ([[User talk:RCalde999|talk]])",
+      "timestamp": "2026-12-04T14:30:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton_(Film)",
+      "summary": "William Afton, also known under the pseudonym Steve Raglan and the Yellow Rabbit while in the Spring Bonnie suit, is a serial killer and the overarching antagonist of the Five Nights at Freddy's film series.  He serves as the…",
+      "tag": "Film",
+      "ai": false
+    },
     {
       "id": "3581988",
       "title": "S.T.A.F.F. Bots",
@@ -79,78 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Candy's_(Series)",
       "summary": "Five Nights at Candy's, commonly abbreviated to FNaC, is an officially-endorsed independent survival horror spin-off series created by Emil Macko that began on July 18, 2015 as a fan game series, and has since gained a large…",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581945",
-      "title": "To Be Beautiful",
-      "type": "edit",
-      "user": "Blitzyblast30",
-      "comment": "Cleaned up grammar",
-      "timestamp": "2026-12-03T02:38:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/To_Be_Beautiful",
-      "summary": "To Be Beautiful is the second story in Fazbear Frights 1: Into the Pit and chronologically the Fazbear Frights series' 2nd story.  It is also the second story in the first graphic novel collection and chronologically the graphic…",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581944",
-      "title": "Plushies (Merchandise)",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "/* Jumbo Plush */",
-      "timestamp": "2026-12-02T23:48:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Plushies_(Merchandise)",
-      "summary": "The Plushies are plush toys based on the Five Nights at Freddy's characters that represent characters from the games, novels, and films.  They are mainly made by Sanshee, Funko, GoodStuff, Hex, Youtooz, and Jazwares.",
-      "tag": "Merch",
-      "ai": false
-    },
-    {
-      "id": "3581940",
-      "title": "Creation",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "stop doing this",
-      "timestamp": "2026-12-02T22:12:39Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Creation",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3581939",
-      "title": "Glamrock Freddy/Gallery",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "",
-      "timestamp": "2026-12-02T22:12:09Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Freddy%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581938",
-      "title": "Gregory",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "",
-      "timestamp": "2026-12-02T22:11:12Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
-      "summary": "Gregory is the main protagonist of Five Nights at Freddy's: Security Breach and a major character of its DLC expansion RUIN.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3581920",
-      "title": "Shadow Freddy (Film)",
-      "type": "edit",
-      "user": "Michael Afton Fangirl",
-      "comment": "Undo revision [[Special:Diff/3546888|3546888]] by [[Special:Contributions/EliteMole035|EliteMole035]] ([[User talk:EliteMole035|talk]])",
-      "timestamp": "2026-12-02T19:38:14Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Shadow_Freddy_(Film)",
-      "summary": "Shadow Freddy is an extra suit featured in the 2023 film Five Nights at Freddy's.  He appears as a spare suit in the Parts & Service room and later contains the corpse of Maxine stuffed inside.",
-      "tag": "Film",
       "ai": false
     }
   ]
