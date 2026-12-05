@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-04T20:20:55.951Z",
+  "generatedAt": "2026-12-05T06:08:13.674Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540349,
+    "edits": 3540367,
     "activeUsers": 165,
     "images": 46282
   },
   "items": [
+    {
+      "id": "3582021",
+      "title": "The Fazbear Fanverse Initiative",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "I assumed the hidden line within the Canceled/Considered section was enough to stop people from moving FNaF Plus. I was wrong. Added a hidden line to FNaF Plus and updated the visible text to better reflect what the section is for.",
+      "timestamp": "2026-12-05T04:59:17Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Fazbear_Fanverse_Initiative",
+      "summary": "The Fazbear Fanverse Initiative, commonly shortened to Fazbear Fanverse or just Fanverse, is a collaborative initiative created on August 21, 2020 by Scott Cawthon, designed to collaborate with popular fan game creators to make…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582018",
+      "title": "Nightmare/Trivia",
+      "type": "edit",
+      "user": "Greyhound028",
+      "comment": "/* Five Nights at Freddy's: Help Wanted */",
+      "timestamp": "2026-12-05T03:41:33Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare%2FTrivia",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3582017",
+      "title": "Happiest Day",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3546972|3546972]] by [[Special:Contributions/GoodlyOpossum621|GoodlyOpossum621]] ([[User talk:GoodlyOpossum621|talk]]) Please do not readd Cassidy. Thank you.",
+      "timestamp": "2026-12-05T01:27:34Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Happiest_Day",
+      "summary": "Happiest Day minigame is the sixth and last hidden minigame in Five Nights at Freddy's 3 to complete.  Along with the end-of-night minigames, this is the only minigame not to be replayed from the Extras menu.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3582015",
+      "title": "Burntrap",
+      "type": "edit",
+      "user": "LaftrMastr",
+      "comment": "Deleting some redundant information.",
+      "timestamp": "2026-12-05T01:00:11Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+      "summary": "Burntrap is the tertiary antagonist of Five Nights at Freddy's: Security Breach.  He is an animatronic of enigmatic origin who resided in the underground ruins of Freddy Fazbear's Pizza Place, appearing in the base game's \"Burn…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3582011",
+      "title": "FNaC 2",
+      "type": "new",
+      "user": "Rainbow3ntity",
+      "comment": "Redirected page to [[Five Nights at Candy's 2]]",
+      "timestamp": "2026-12-04T22:53:25Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNaC_2",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3582003",
       "title": "Five Nights at Freddy's: Fazbear Frights (Series)",
@@ -91,66 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/S.T.A.F.F._Bots",
       "summary": "The S. T.",
       "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3581984",
-      "title": "Bonnie the Rabbit",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3546945|3546945]] by [[Special:Contributions/StoryJam|StoryJam]] ([[User talk:StoryJam|talk]]) Official, but not needed here.",
-      "timestamp": "2026-12-03T23:27:15Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit",
-      "summary": "Bonnie the Rabbit is one of the four original animatronics of Freddy Fazbear's Pizza and a major antagonist in the Five Nights at Freddy's series.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581983",
-      "title": "Montgomery Gator",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3546944|3546944]] by [[Special:Contributions/HospitableHummingbird492|HospitableHummingbird492]] ([[User talk:HospitableHummingbird492|talk]])",
-      "timestamp": "2026-12-03T23:25:44Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Montgomery_Gator",
-      "summary": "Montgomery Gator, also known as Monty, is a glamrock animatronic who appears in Five Nights at Freddy's: Security Breach and RUIN as a major antagonist.  He is the bassist of the Glamrock band, having replaced Glamrock Bonnie…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3581978",
-      "title": "Glamrock Freddy",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3546941|3546941]] by [[Special:Contributions/HospitableHummingbird492|HospitableHummingbird492]] ([[User talk:HospitableHummingbird492|talk]])",
-      "timestamp": "2026-12-03T22:56:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Freddy",
-      "summary": "Glamrock Freddy, also known simply as Freddy Fazbear, is Freddy Fazbear's glamrock counterpart who appears in Five Nights at Freddy's: Security Breach as the titular deuteragonist and ally to Gregory.  He is the leader and mascot…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581958",
-      "title": "Funko POP!",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2026-12-03T18:04:58Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Funko_POP!",
-      "summary": "A list of collectible Funko POP!  figurines based on the Five Nights at Freddy's characters, designed by Funko Inc.",
-      "tag": "Merch",
-      "ai": false
-    },
-    {
-      "id": "3581948",
-      "title": "Five Nights at Candy's (Series)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-03T03:14:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Candy's_(Series)",
-      "summary": "Five Nights at Candy's, commonly abbreviated to FNaC, is an officially-endorsed independent survival horror spin-off series created by Emil Macko that began on July 18, 2015 as a fan game series, and has since gained a large…",
-      "tag": "Character",
       "ai": false
     }
   ]
