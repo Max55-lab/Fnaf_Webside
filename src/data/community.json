@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-05T06:08:13.674Z",
+  "generatedAt": "2026-12-05T19:53:53.806Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540367,
-    "activeUsers": 165,
+    "edits": 3540363,
+    "activeUsers": 171,
     "images": 46282
   },
   "items": [
+    {
+      "id": "3582022",
+      "title": "Action Figures",
+      "type": "edit",
+      "user": "PikaWare",
+      "comment": "/* Gallery */",
+      "timestamp": "2026-12-05T08:58:30Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Action_Figures",
+      "summary": "A list of Five Nights at Freddy's character Action Figures released from 2016-2025 by primarily Funko Inc.  and Jazwares, LLC.",
+      "tag": "Merch",
+      "ai": false
+    },
     {
       "id": "3582021",
       "title": "The Fazbear Fanverse Initiative",
@@ -139,18 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton_(Film)",
       "summary": "William Afton, also known under the pseudonym Steve Raglan and the Yellow Rabbit while in the Spring Bonnie suit, is a serial killer and the overarching antagonist of the Five Nights at Freddy's film series.  He serves as the…",
       "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3581988",
-      "title": "S.T.A.F.F. Bots",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "Undo revision [[Special:Diff/3546936|3546936]] by [[Special:Contributions/Callmejulius|Callmejulius]] ([[User talk:Callmejulius|talk]]) Chef Bot didn't realize Cassie's dad because it's the V.R. game, not the reality.",
-      "timestamp": "2026-12-04T00:13:15Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/S.T.A.F.F._Bots",
-      "summary": "The S. T.",
-      "tag": "Game",
       "ai": false
     }
   ]
