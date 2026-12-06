@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-06T05:54:43.324Z",
+  "generatedAt": "2026-12-06T15:17:00.091Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3084,
-    "edits": 3540369,
-    "activeUsers": 171,
+    "edits": 3540373,
+    "activeUsers": 172,
     "images": 46282
   },
   "items": [
+    {
+      "id": "3582035",
+      "title": "Freddy (disambiguation)",
+      "type": "edit",
+      "user": "DumbfoundedSalamander010",
+      "comment": "",
+      "timestamp": "2026-12-06T12:06:11Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_(disambiguation)",
+      "summary": "This article is a disambiguation page for Freddy.  The following is a list of links to pages that might share the same title.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3582029",
       "title": "Ella (Fazbear Frights)",
@@ -139,18 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Pete_Dinglewood",
       "summary": "Pete Dinglewood is the main protagonist of Step Closer, the first story in the book of the same name.  He later briefly appears in the tenth Stitchwraith Stinger.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3581998",
-      "title": "Five Nights at Freddy's: Fazbear Frights 3: 1:35AM",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-04T18:04:12Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_3%3A_1%3A35AM",
-      "summary": "Five Nights at Freddy's: Fazbear Frights #3: 1:35AM, commonly shortened to just Fazbear Frights #3 or 1:35AM, is a horror anthology novel written by Scott Cawthon, Elley Cooper, and Andrea Waggener and published by Scholastic…",
-      "tag": "Book",
       "ai": false
     }
   ]
