@@ -1,14 +1,110 @@
 {
-  "generatedAt": "2026-12-16T16:43:02.755Z",
+  "generatedAt": "2026-12-16T23:46:17.119Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541099,
+    "edits": 3541124,
     "activeUsers": 165,
-    "images": 46521
+    "images": 46531
   },
   "items": [
+    {
+      "id": "3582827",
+      "title": "Five Nights at Freddy's: Security Breach 2",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3547762|3547762]] by [[Special:Contributions/Vindi1006|Vindi1006]] ([[User talk:Vindi1006|talk]]) This is less direct and is possibly just a coincidence. Moved to Trivia.",
+      "timestamp": "2026-12-16T22:36:49Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Security_Breach_2",
+      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582825",
+      "title": "Scooping Room",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "",
+      "timestamp": "2026-12-16T21:05:52Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scooping_Room",
+      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3582824",
+      "title": "Franchisee (FFPS)",
+      "type": "edit",
+      "user": "KabanosEater",
+      "comment": "same image as the one before it",
+      "timestamp": "2026-12-16T21:00:17Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Franchisee_(FFPS)",
+      "summary": "The franchisee is the main protagonist of Freddy Fazbear's Pizzeria Simulator.  They are the manager and owner of Freddy Fazbear's Pizza Place.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582822",
+      "title": "Action Figures",
+      "type": "edit",
+      "user": "Amazing Train",
+      "comment": "",
+      "timestamp": "2026-12-16T20:19:19Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Action_Figures",
+      "summary": "A list of Five Nights at Freddy's character Action Figures released from 2016-2025 by primarily Funko Inc.  and Jazwares, LLC.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3582818",
+      "title": "Plushies (Merchandise)",
+      "type": "edit",
+      "user": "Amazing Train",
+      "comment": "/* Wave 4 */",
+      "timestamp": "2026-12-16T20:07:57Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Plushies_(Merchandise)",
+      "summary": "The Plushies are plush toys based on the Five Nights at Freddy's characters that represent characters from the games, novels, and films.  They are mainly made by Sanshee, Funko, GoodStuff, Hex, Youtooz, and Jazwares.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3582807",
+      "title": "Scottgames, LLC",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-16T18:25:59Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
+      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3582806",
+      "title": "Glamrock Freddy/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-16T18:23:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Freddy%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582805",
+      "title": "Anniversaries",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-16T18:22:47Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Anniversaries",
+      "summary": "This is a list of official anniversaries celebrated for special events, like announcements for the upcoming game, the future of the franchise, behind-the-scenes, etc.  The official anniversary date is August 8th, the same date on…",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3582802",
       "title": "Michael Afton",
@@ -18,18 +114,6 @@
       "timestamp": "2026-12-16T16:28:42Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
       "summary": "Michael Afton, also nicknamed \"Eggs Benedict\" by the HandUnit, is the main protagonist of Five Nights at Freddy's: Sister Location.  He is also the eldest son of Fazbear Entertainment's co-founder and serial killer William Afton…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582798",
-      "title": "Franchisee (FFPS)",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "You’re right but it does have some similarities in that its fur color and clothing color can resemble Glamrock Freddy so hopefully this is better",
-      "timestamp": "2026-12-16T15:37:15Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Franchisee_(FFPS)",
-      "summary": "The franchisee is the main protagonist of Freddy Fazbear's Pizzeria Simulator.  They are the manager and owner of Freddy Fazbear's Pizza Place.",
       "tag": "Character",
       "ai": false
     },
@@ -67,90 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Chica%2FGallery",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582792",
-      "title": "Glamrock Freddy/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-16T15:31:03Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glamrock_Freddy%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582790",
-      "title": "Anniversaries",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-16T15:29:07Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Anniversaries",
-      "summary": "This is a list of official anniversaries celebrated for special events, like announcements for the upcoming game, the future of the franchise, behind-the-scenes, etc.  The official anniversary date is August 8th, the same date on…",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582781",
-      "title": "Balloon Boy (FNaF+)",
-      "type": "edit",
-      "user": "Hackerp000",
-      "comment": "",
-      "timestamp": "2026-12-16T08:57:54Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Balloon_Boy_(FNaF%2B)",
-      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582780",
-      "title": "Flumpty Comics",
-      "type": "edit",
-      "user": "Hackerp000",
-      "comment": "/* Birthday Boy Blam */",
-      "timestamp": "2026-12-16T06:29:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Flumpty_Comics",
-      "summary": "The contents of this article or section are from projects not a part of the Fazbear Fanverse initiative.  This includes pre-rebooted versions of the games, cancelled projects, etc.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582774",
-      "title": "Candy the Cat/Gallery",
-      "type": "edit",
-      "user": "VeryBigMan2",
-      "comment": "/* Five Nights at Candy's */",
-      "timestamp": "2026-12-16T05:37:28Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Candy_the_Cat%2FGallery",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582773",
-      "title": "Five Nights at Freddy's: Forgotten Horrors 1",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-16T05:22:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Forgotten_Horrors_1",
-      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582771",
-      "title": "Five Nights at Freddy's Interactive Novel 3: Escape the Pizzaplex",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-16T04:40:25Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Interactive_Novel_3%3A_Escape_the_Pizzaplex",
-      "summary": "Five Nights at Freddy's Interactive Novel #3: Escape the Pizzaplex, commonly shortened to Interactive Novel #3 or just Escape the Pizzaplex, is a Choose Your Own Adventure horror novel written by Scott Cawthon and Lyndsay Ely and…",
-      "tag": "Book",
       "ai": false
     }
   ]
