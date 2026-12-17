@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-17T04:43:45.063Z",
+  "generatedAt": "2026-12-17T12:25:04.968Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
     "edits": 3541192,
-    "activeUsers": 165,
+    "activeUsers": 167,
     "images": 46554
   },
   "items": [
+    {
+      "id": "3582896",
+      "title": "Dee Dee",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Reverted edits by [[Special:Contributions/Purplax|Purplax]] ([[User talk:Purplax|talk]]) to last revision by [[User:Amazing Train|Amazing Train]]",
+      "timestamp": "2026-12-17T05:04:33Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dee_Dee",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3582895",
       "title": "Five Nights at Freddy's 3 (Film)",
@@ -55,18 +67,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2%3A_The_Official_Movie_Novel",
       "summary": "Five Nights at Freddy's #2: The Official Movie Novel is a horror mystery novel adaptation of the 2025 horror film Five Nights at Freddy's 2, originally written by Scott Cawthon, adapted by Andrea Waggener, and published by…",
       "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582875",
-      "title": "Dee Dee",
-      "type": "edit",
-      "user": "Purplax",
-      "comment": "",
-      "timestamp": "2026-12-17T03:16:57Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dee_Dee",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Wiki",
       "ai": false
     },
     {
