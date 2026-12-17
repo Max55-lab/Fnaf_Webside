@@ -1,14 +1,98 @@
 {
-  "generatedAt": "2026-12-17T12:25:04.968Z",
+  "generatedAt": "2026-12-17T21:48:01.544Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541192,
+    "edits": 3541210,
     "activeUsers": 167,
-    "images": 46554
+    "images": 46563
   },
   "items": [
+    {
+      "id": "3582915",
+      "title": "The Mimic",
+      "type": "edit",
+      "user": "WRYFL6",
+      "comment": "",
+      "timestamp": "2026-12-17T21:26:48Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
+      "summary": "The Mimic, also referred to as M2, is the main antagonist of the Steel Wool era of Five Nights at Freddy's video games.  M2 first debuts as the main antagonist in the RUIN DLC for Security Breach, and as the titular main…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582914",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 3",
+      "type": "edit",
+      "user": "BrainyMarten934",
+      "comment": "/* Gallery */",
+      "timestamp": "2026-12-17T20:21:43Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._3",
+      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  3 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon, Kelly Parra, and Andrea…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3582913",
+      "title": "Five Nights at Freddy's Ultimate Guide Version 2.0",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Trivia */",
+      "timestamp": "2026-12-17T18:20:07Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Ultimate_Guide_Version_2.0",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582911",
+      "title": "Five Laps at Freddy's",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Trivia */",
+      "timestamp": "2026-12-17T17:06:02Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Laps_at_Freddy's",
+      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582910",
+      "title": "Five Nights at Freddy's: The Freddy Files",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-17T15:57:14Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files",
+      "summary": "Five Nights at Freddy's: The Freddy Files is a Five Nights at Freddy's guidebook written by Scott Cawthon and published by Scholastic Corp.  on August 29, 2017, via paperback and ebook, as the first installment in the The Freddy…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582909",
+      "title": "Freddy Fazbear's Pizzeria Simulator",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-17T15:54:35Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear's_Pizzeria_Simulator",
+      "summary": "Freddy Fazbear's Pizzeria Simulator, commonly abbreviated to FFPS and also known as FNaF 6: Pizzeria Simulator, is an independent point-and-click sit-and-survive horror game developed and published by Scottgames, LLC, which…",
+      "tag": "Location",
+      "ai": false
+    },
+    {
+      "id": "3582898",
+      "title": "Freddy Fazbear/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-17T15:49:16Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3582896",
       "title": "Dee Dee",
@@ -67,90 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2%3A_The_Official_Movie_Novel",
       "summary": "Five Nights at Freddy's #2: The Official Movie Novel is a horror mystery novel adaptation of the 2025 horror film Five Nights at Freddy's 2, originally written by Scott Cawthon, adapted by Andrea Waggener, and published by…",
       "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582869",
-      "title": "Charlotte Emily (Film)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:11:24Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Charlotte_Emily_(Film)",
-      "summary": "Charlotte Emily is a major character in the 2025 film Five Nights at Freddy's 2.  She was the daughter of Henry Emily, who was killed at Freddy Fazbear's Pizza by William Afton, the father of her friend Vanessa Shelly.",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582868",
-      "title": "Five Nights at Freddy's (Film Series)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:11:02Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Film_Series)",
-      "summary": "Five Nights at Freddy's is a supernatural horror film series directed by Emma Tammi and is based on the Five Nights at Freddy's video game series by Scott Cawthon.  They're produced by Blumhouse Productions, LLC and Scott Cawthon…",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582867",
-      "title": "Timeline (Film Series)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:10:35Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Film_Series)",
-      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582866",
-      "title": "Five Nights at Freddy's 2 (Film)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:10:16Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2_(Film)",
-      "summary": "Five Nights at Freddy's 2 is a supernatural horror feature film directed by Emma Tammi and is the second installment in the Five Nights at Freddy's film series, which is based on Scott Cawthon's video game series of the same…",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582865",
-      "title": "Minor Characters (Film)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:10:02Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Minor_Characters_(Film)",
-      "summary": "This is a list of minor characters that appeared in the Five Nights at Freddy's film series.",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582864",
-      "title": "Continuities",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:09:43Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities",
-      "summary": "Continuities are the individual or series of the Five Nights at Freddy's franchise that contain different lore elements and plotlines.  Despite their similarities, continuities and canonicity are distinct terms.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582863",
-      "title": "Andrea Waggener",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T03:09:23Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Andrea_Waggener",
-      "summary": "Andrea Rains Waggener is a co-author of the Fazbear Frights series and the Tales from the Pizzaplex series.",
-      "tag": "Location",
       "ai": false
     }
   ]
