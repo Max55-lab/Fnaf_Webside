@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-18T04:00:02.710Z",
+  "generatedAt": "2026-12-18T11:59:53.162Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541221,
-    "activeUsers": 167,
+    "edits": 3541228,
+    "activeUsers": 166,
     "images": 46564
   },
   "items": [
+    {
+      "id": "3582932",
+      "title": "Five Nights at Freddy's 3 (Film)",
+      "type": "edit",
+      "user": "RestfulMallard164",
+      "comment": "",
+      "timestamp": "2026-12-18T07:50:42Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_3_(Film)",
+      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
+      "tag": "Film",
+      "ai": false
+    },
+    {
+      "id": "3582931",
+      "title": "Five Nights at Freddy's: The Ride",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "",
+      "timestamp": "2026-12-18T06:04:27Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Ride",
+      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582930",
+      "title": "Michael Afton",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "Unfortunately not confirmed",
+      "timestamp": "2026-12-18T05:27:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
+      "summary": "Michael Afton, also nicknamed \"Eggs Benedict\" by the HandUnit, is the main protagonist of Five Nights at Freddy's: Sister Location.  He is also the eldest son of Fazbear Entertainment's co-founder and serial killer William Afton…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582929",
+      "title": "Bon-Bon",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "Extra space",
+      "timestamp": "2026-12-18T04:41:24Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bon-Bon",
+      "summary": "Bon-Bon, occasionally spelled Bon Bon, also known as Bonnie Hand Puppet, and also sometimes referred to as Bonnie by the HandUnit, is a Funtime animatronic and secondary antagonist who first appeared in Five Nights at Freddy's…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582928",
+      "title": "Happiest Day",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "Oh whoops, never mind already mentioned on the minor characters' page",
+      "timestamp": "2026-12-18T04:29:06Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Happiest_Day",
+      "summary": "Happiest Day minigame is the sixth and last hidden minigame in Five Nights at Freddy's 3 to complete.  Along with the end-of-night minigames, this is the only minigame not to be replayed from the Extras menu.",
+      "tag": "Game",
+      "ai": false
+    },
     {
       "id": "3582925",
       "title": "Ball Pit",
@@ -90,66 +150,6 @@
       "timestamp": "2026-12-17T23:07:08Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
       "summary": "The Mimic, also referred to as M2, is the main antagonist of the Steel Wool era of Five Nights at Freddy's video games.  M2 first debuts as the main antagonist in the RUIN DLC for Security Breach, and as the titular main…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582916",
-      "title": "Jumpscares (FNaF: SB)",
-      "type": "edit",
-      "user": "MJ2575",
-      "comment": "changed 1:00PM to 1.00AM",
-      "timestamp": "2026-12-17T22:13:59Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Jumpscares_(FNaF%3A_SB)",
-      "summary": "A list of all jumpscares in Five Nights at Freddy's: Security Breach and the free DLC RUIN.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3582914",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 3",
-      "type": "edit",
-      "user": "BrainyMarten934",
-      "comment": "/* Gallery */",
-      "timestamp": "2026-12-17T20:21:43Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._3",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  3 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon, Kelly Parra, and Andrea…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3582913",
-      "title": "Five Nights at Freddy's Ultimate Guide Version 2.0",
-      "type": "edit",
-      "user": "MatTamDude",
-      "comment": "/* Trivia */",
-      "timestamp": "2026-12-17T18:20:07Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Ultimate_Guide_Version_2.0",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582911",
-      "title": "Five Laps at Freddy's",
-      "type": "edit",
-      "user": "MatTamDude",
-      "comment": "/* Trivia */",
-      "timestamp": "2026-12-17T17:06:02Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Laps_at_Freddy's",
-      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582910",
-      "title": "Five Nights at Freddy's: The Freddy Files",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-17T15:57:14Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files",
-      "summary": "Five Nights at Freddy's: The Freddy Files is a Five Nights at Freddy's guidebook written by Scott Cawthon and published by Scholastic Corp.  on August 29, 2017, via paperback and ebook, as the first installment in the The Freddy…",
       "tag": "Character",
       "ai": false
     }
