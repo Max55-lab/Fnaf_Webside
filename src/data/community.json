@@ -1,24 +1,60 @@
 {
-  "generatedAt": "2026-12-18T11:59:53.162Z",
+  "generatedAt": "2026-12-18T17:38:30.640Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541228,
+    "edits": 3541242,
     "activeUsers": 166,
-    "images": 46564
+    "images": 46567
   },
   "items": [
     {
-      "id": "3582932",
+      "id": "3582946",
+      "title": "One Night at Flumpty's",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3547877|3547877]] by [[Special:Contributions/UnwaveringChamois813|UnwaveringChamois813]] ([[User talk:UnwaveringChamois813|talk]])",
+      "timestamp": "2026-12-18T17:33:01Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/One_Night_at_Flumpty's",
+      "summary": "One Night at Flumpty's, abbreviated as ONaF, is a point-and-click Five Nights at Freddy's parody created by Jonochrome, featuring a cast of original cartoon characters.  It is the first installment of the One Night at Flumpty's…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582944",
+      "title": "Five Nights at Freddy's: The Freddy Files Updated Edition",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-18T16:01:56Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_Updated_Edition",
+      "summary": "Five Nights at Freddy's: The Freddy Files Updated Edition is a Five Nights at Freddy's guidebook serving as an updated version of the Five Nights at Freddy's: The Freddy Files, written by Scott Cawthon and published by Scholastic…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582936",
       "title": "Five Nights at Freddy's 3 (Film)",
       "type": "edit",
-      "user": "RestfulMallard164",
-      "comment": "",
-      "timestamp": "2026-12-18T07:50:42Z",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3547867|3547867]] by [[Special:Contributions/RestfulMallard164|RestfulMallard164]] ([[User talk:RestfulMallard164|talk]])",
+      "timestamp": "2026-12-18T14:48:56Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_3_(Film)",
       "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
       "tag": "Film",
+      "ai": false
+    },
+    {
+      "id": "3582934",
+      "title": "Welcome Show Animatronics",
+      "type": "edit",
+      "user": "EntrancedOtter911",
+      "comment": "",
+      "timestamp": "2026-12-18T14:41:02Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Welcome_Show_Animatronics",
+      "summary": "The Welcome Show animatronics are old, sessile animatronics created by Edwin Murray that first appeared in Five Nights at Freddy's: Secret of the Mimic during the \"Demo-tronic Welcome Show\" sequence and throughout the game.  The…",
+      "tag": "Game",
       "ai": false
     },
     {
@@ -115,42 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Official_Movie_Novel",
       "summary": "Five Nights at Freddy's: The Official Movie Novel is a horror mystery novel adaptation of the 2023 horror film Five Nights at Freddy's, originally written by Scott Cawthon, Seth Cuddeback, and Emma Tammi, adapted by Andrea…",
       "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582920",
-      "title": "Elizabeth Afton (Novel Trilogy)",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "",
-      "timestamp": "2026-12-18T00:16:52Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton_(Novel_Trilogy)",
-      "summary": "Elizabeth Afton is the secondary antagonist of the Five Nights at Freddy's novel series.  Originally the abused and neglected daughter of William Afton, she became obsessed with the clown animatronic that her father obsessively…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3582918",
-      "title": "Eyesaur",
-      "type": "edit",
-      "user": "Aaron526",
-      "comment": "",
-      "timestamp": "2026-12-17T23:40:00Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Eyesaur",
-      "summary": "Eyesaur (referred as The Eyesaur in the third game) is a recurring antagonist of the One Night at Flumpty's trilogy.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582917",
-      "title": "The Mimic",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3547850|3547850]] by [[Special:Contributions/WRYFL6|WRYFL6]] ([[User talk:WRYFL6|talk]])",
-      "timestamp": "2026-12-17T23:07:08Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
-      "summary": "The Mimic, also referred to as M2, is the main antagonist of the Steel Wool era of Five Nights at Freddy's video games.  M2 first debuts as the main antagonist in the RUIN DLC for Security Breach, and as the titular main…",
-      "tag": "Character",
       "ai": false
     }
   ]
