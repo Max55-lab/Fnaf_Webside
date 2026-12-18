@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-18T17:38:30.640Z",
+  "generatedAt": "2026-12-18T21:37:17.736Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541242,
+    "edits": 3541253,
     "activeUsers": 166,
-    "images": 46567
+    "images": 46571
   },
   "items": [
+    {
+      "id": "3582955",
+      "title": "Action Figures",
+      "type": "edit",
+      "user": "Amazing Train",
+      "comment": "",
+      "timestamp": "2026-12-18T20:22:31Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Action_Figures",
+      "summary": "A list of Five Nights at Freddy's character Action Figures released from 2016-2025 by primarily Funko Inc.  and Jazwares, LLC.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3582949",
+      "title": "Five Nights at Freddy's: Secret of the Mimic",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-18T18:28:23Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Secret_of_the_Mimic",
+      "summary": "Five Nights at Freddy's: Secret of the Mimic, commonly abbreviated to FNaF: SotM, is an independent free-roam survival horror game developed by Steel Wool Studios, Inc.  and published by Scottgames, LLC, which released on June…",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3582946",
       "title": "One Night at Flumpty's",
@@ -127,30 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Yellow_Rabbit_(Fazbear_Frights)",
       "summary": "The Yellow Rabbit is the main antagonist of Into the Pit, the first story of the book of the same name, as well as the video game adaptation of the story.  It is a supernatural entity that stalks Oswald during his visits to…",
       "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3582923",
-      "title": "Five Nights at Freddy's 2: The Official Movie Novel",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-18T00:47:58Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2%3A_The_Official_Movie_Novel",
-      "summary": "Five Nights at Freddy's #2: The Official Movie Novel is a horror mystery novel adaptation of the 2025 horror film Five Nights at Freddy's 2, originally written by Scott Cawthon, adapted by Andrea Waggener, and published by…",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582922",
-      "title": "Five Nights at Freddy's: The Official Movie Novel",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-18T00:47:55Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Official_Movie_Novel",
-      "summary": "Five Nights at Freddy's: The Official Movie Novel is a horror mystery novel adaptation of the 2023 horror film Five Nights at Freddy's, originally written by Scott Cawthon, Seth Cuddeback, and Emma Tammi, adapted by Andrea…",
-      "tag": "Film",
       "ai": false
     }
   ]
