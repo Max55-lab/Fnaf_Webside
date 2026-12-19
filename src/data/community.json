@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-19T11:30:37.851Z",
+  "generatedAt": "2026-12-19T16:32:54.143Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541284,
-    "activeUsers": 166,
+    "edits": 3541286,
+    "activeUsers": 165,
     "images": 46586
   },
   "items": [
+    {
+      "id": "3582995",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Please wait for an official release to add this info.",
+      "timestamp": "2026-12-19T15:07:25Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3582992",
+      "title": "Bonnie the Rabbit/Gallery",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "",
+      "timestamp": "2026-12-19T13:06:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582991",
+      "title": "Five Nights at Freddy's Ultimate Guide Version 2.0",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "",
+      "timestamp": "2026-12-19T12:59:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Ultimate_Guide_Version_2.0",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3582987",
       "title": "Chica the Chicken/Gallery",
@@ -17,18 +53,6 @@
       "comment": "",
       "timestamp": "2026-12-19T07:05:32Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582986",
-      "title": "Bonnie the Rabbit/Gallery",
-      "type": "edit",
-      "user": "Dangdo24",
-      "comment": "",
-      "timestamp": "2026-12-19T07:05:24Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
       "ai": false
@@ -94,18 +118,6 @@
       "ai": false
     },
     {
-      "id": "3582961",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3547891|3547891]] by [[Special:Contributions/BrainyMarten934|BrainyMarten934]] ([[User talk:BrainyMarten934|talk]])",
-      "timestamp": "2026-12-19T00:12:30Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Book",
-      "ai": false
-    },
-    {
       "id": "3582960",
       "title": "Ella (Fazbear Frights)",
       "type": "edit",
@@ -138,18 +150,6 @@
       "timestamp": "2026-12-18T18:28:23Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Secret_of_the_Mimic",
       "summary": "Five Nights at Freddy's: Secret of the Mimic, commonly abbreviated to FNaF: SotM, is an independent free-roam survival horror game developed by Steel Wool Studios, Inc.  and published by Scottgames, LLC, which released on June…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582946",
-      "title": "One Night at Flumpty's",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3547877|3547877]] by [[Special:Contributions/UnwaveringChamois813|UnwaveringChamois813]] ([[User talk:UnwaveringChamois813|talk]])",
-      "timestamp": "2026-12-18T17:33:01Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/One_Night_at_Flumpty's",
-      "summary": "One Night at Flumpty's, abbreviated as ONaF, is a point-and-click Five Nights at Freddy's parody created by Jonochrome, featuring a cast of original cartoon characters.  It is the first installment of the One Night at Flumpty's…",
       "tag": "Character",
       "ai": false
     }
