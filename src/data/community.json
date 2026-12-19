@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-18T21:37:17.736Z",
+  "generatedAt": "2026-12-19T03:56:19.008Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541253,
+    "edits": 3541278,
     "activeUsers": 166,
-    "images": 46571
+    "images": 46586
   },
   "items": [
+    {
+      "id": "3582982",
+      "title": "Five Nights at Freddy's: The Ultimate Guide",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T03:47:50Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Ultimate_Guide",
+      "summary": "Five Nights at Freddy's: The Ultimate Guide is a Five Nights at Freddy's guidebook serving as an updated, ultimate version of Five Nights at Freddy's: The Freddy Files Updated Edition, written by Scott Cawthon and published by…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582966",
+      "title": "Five Nights at Freddy's: The Freddy Files Updated Edition",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T03:15:13Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_Updated_Edition",
+      "summary": "Five Nights at Freddy's: The Freddy Files Updated Edition is a Five Nights at Freddy's guidebook serving as an updated version of Five Nights at Freddy's: The Freddy Files, written by Scott Cawthon and published by Scholastic…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582965",
+      "title": "Five Nights at Freddy's: The Freddy Files",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T03:05:33Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files",
+      "summary": "Five Nights at Freddy's: The Freddy Files is a Five Nights at Freddy's guidebook written by Scott Cawthon and published by Scholastic Corp.  on August 29, 2017, via paperback and ebook, as the first installment in The Freddy…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582961",
+      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3547891|3547891]] by [[Special:Contributions/BrainyMarten934|BrainyMarten934]] ([[User talk:BrainyMarten934|talk]])",
+      "timestamp": "2026-12-19T00:12:30Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3582960",
+      "title": "Ella (Fazbear Frights)",
+      "type": "edit",
+      "user": "FredCat100",
+      "comment": "It's the template, mates... Update them in here ain't make it workable.",
+      "timestamp": "2026-12-19T00:09:14Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ella_(Fazbear_Frights)",
+      "summary": "Ella is a miniature doll-like animatronic who first appears as the main antagonist of 1:35 A. M.",
+      "tag": "Book",
+      "ai": false
+    },
     {
       "id": "3582955",
       "title": "Action Figures",
@@ -42,18 +102,6 @@
       "timestamp": "2026-12-18T17:33:01Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/One_Night_at_Flumpty's",
       "summary": "One Night at Flumpty's, abbreviated as ONaF, is a point-and-click Five Nights at Freddy's parody created by Jonochrome, featuring a cast of original cartoon characters.  It is the first installment of the One Night at Flumpty's…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582944",
-      "title": "Five Nights at Freddy's: The Freddy Files Updated Edition",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-18T16:01:56Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_Updated_Edition",
-      "summary": "Five Nights at Freddy's: The Freddy Files Updated Edition is a Five Nights at Freddy's guidebook serving as an updated version of the Five Nights at Freddy's: The Freddy Files, written by Scott Cawthon and published by Scholastic…",
       "tag": "Character",
       "ai": false
     },
@@ -103,54 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
       "summary": "Michael Afton, also nicknamed \"Eggs Benedict\" by the HandUnit, is the main protagonist of Five Nights at Freddy's: Sister Location.  He is also the eldest son of Fazbear Entertainment's co-founder and serial killer William Afton…",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582929",
-      "title": "Bon-Bon",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "Extra space",
-      "timestamp": "2026-12-18T04:41:24Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bon-Bon",
-      "summary": "Bon-Bon, occasionally spelled Bon Bon, also known as Bonnie Hand Puppet, and also sometimes referred to as Bonnie by the HandUnit, is a Funtime animatronic and secondary antagonist who first appeared in Five Nights at Freddy's…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582928",
-      "title": "Happiest Day",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "Oh whoops, never mind already mentioned on the minor characters' page",
-      "timestamp": "2026-12-18T04:29:06Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Happiest_Day",
-      "summary": "Happiest Day minigame is the sixth and last hidden minigame in Five Nights at Freddy's 3 to complete.  Along with the end-of-night minigames, this is the only minigame not to be replayed from the Extras menu.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3582925",
-      "title": "Ball Pit",
-      "type": "edit",
-      "user": "Aaron526",
-      "comment": "",
-      "timestamp": "2026-12-18T02:39:18Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ball_Pit",
-      "summary": "The Ball Pit is an object that first appeared in Into the Pit, the first story of Fazbear Frights 1: Into the Pit, and is a crucial object that plays a role in the Stitchwraith Stingers.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3582924",
-      "title": "Yellow Rabbit (Fazbear Frights)",
-      "type": "edit",
-      "user": "Aaron526",
-      "comment": "",
-      "timestamp": "2026-12-18T02:37:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Yellow_Rabbit_(Fazbear_Frights)",
-      "summary": "The Yellow Rabbit is the main antagonist of Into the Pit, the first story of the book of the same name, as well as the video game adaptation of the story.  It is a supernatural entity that stalks Oswald during his visits to…",
-      "tag": "Book",
       "ai": false
     }
   ]
