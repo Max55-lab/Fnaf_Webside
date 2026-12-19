@@ -1,24 +1,72 @@
 {
-  "generatedAt": "2026-12-19T16:32:54.143Z",
+  "generatedAt": "2026-12-19T20:53:35.690Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541286,
+    "edits": 3541301,
     "activeUsers": 165,
     "images": 46586
   },
   "items": [
     {
-      "id": "3582995",
+      "id": "3583009",
       "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
       "type": "edit",
       "user": "ViolettSmith",
-      "comment": "Please wait for an official release to add this info.",
-      "timestamp": "2026-12-19T15:07:25Z",
+      "comment": "",
+      "timestamp": "2026-12-19T20:14:25Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
       "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
       "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3583006",
+      "title": "Ralph",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T19:44:29Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ralph",
+      "summary": "Ralph, better known as Phone Guy, is a supporting character in the Five Nights at Freddy's series and the deuteragonist of Five Nights at Freddy's as well as its sequel game.  He was an employee who worked for the establishment…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583003",
+      "title": "Freddy Fazbear's Pizza",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T18:44:58Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear's_Pizza",
+      "summary": "Freddy Fazbear's Pizza is the name of the entertainment restaurant chain that appears in the Five Nights at Freddy's franchise.",
+      "tag": "Location",
+      "ai": false
+    },
+    {
+      "id": "3583002",
+      "title": "Five Nights at Freddy's: Help Wanted",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-19T18:41:35Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Help_Wanted",
+      "summary": "Five Nights at Freddy's: Help Wanted, commonly abbreviated to FNaF: HW and also known as Five Nights at Freddy's VR or FNaF VR, is an independent sit-and-survive action horror game developed by Steel Wool Studios, Inc.  and…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582999",
+      "title": "Gallery",
+      "type": "edit",
+      "user": "Lucasaurus Rex",
+      "comment": "/* Trivia */",
+      "timestamp": "2026-12-19T18:34:29Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gallery",
+      "summary": "The gallery is a feature that displays the different models of animatronics.  It first appeared in Five Nights at Freddy's: Help Wanted and returned in Five Nights at Freddy's: Help Wanted 2.",
+      "tag": "Game",
       "ai": false
     },
     {
@@ -102,54 +150,6 @@
       "timestamp": "2026-12-19T03:15:13Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_Updated_Edition",
       "summary": "Five Nights at Freddy's: The Freddy Files Updated Edition is a Five Nights at Freddy's guidebook serving as an updated version of Five Nights at Freddy's: The Freddy Files, written by Scott Cawthon and published by Scholastic…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582965",
-      "title": "Five Nights at Freddy's: The Freddy Files",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-19T03:05:33Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files",
-      "summary": "Five Nights at Freddy's: The Freddy Files is a Five Nights at Freddy's guidebook written by Scott Cawthon and published by Scholastic Corp.  on August 29, 2017, via paperback and ebook, as the first installment in The Freddy…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582960",
-      "title": "Ella (Fazbear Frights)",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "It's the template, mates... Update them in here ain't make it workable.",
-      "timestamp": "2026-12-19T00:09:14Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ella_(Fazbear_Frights)",
-      "summary": "Ella is a miniature doll-like animatronic who first appears as the main antagonist of 1:35 A. M.",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3582955",
-      "title": "Action Figures",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2026-12-18T20:22:31Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Action_Figures",
-      "summary": "A list of Five Nights at Freddy's character Action Figures released from 2016-2025 by primarily Funko Inc.  and Jazwares, LLC.",
-      "tag": "Merch",
-      "ai": false
-    },
-    {
-      "id": "3582949",
-      "title": "Five Nights at Freddy's: Secret of the Mimic",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-18T18:28:23Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Secret_of_the_Mimic",
-      "summary": "Five Nights at Freddy's: Secret of the Mimic, commonly abbreviated to FNaF: SotM, is an independent free-roam survival horror game developed by Steel Wool Studios, Inc.  and published by Scottgames, LLC, which released on June…",
       "tag": "Character",
       "ai": false
     }
