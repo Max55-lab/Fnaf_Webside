@@ -1,14 +1,62 @@
 {
-  "generatedAt": "2026-12-19T03:56:19.008Z",
+  "generatedAt": "2026-12-19T11:30:37.851Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541278,
+    "edits": 3541284,
     "activeUsers": 166,
     "images": 46586
   },
   "items": [
+    {
+      "id": "3582987",
+      "title": "Chica the Chicken/Gallery",
+      "type": "edit",
+      "user": "Dangdo24",
+      "comment": "",
+      "timestamp": "2026-12-19T07:05:32Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582986",
+      "title": "Bonnie the Rabbit/Gallery",
+      "type": "edit",
+      "user": "Dangdo24",
+      "comment": "",
+      "timestamp": "2026-12-19T07:05:24Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3582985",
+      "title": "Mangle/Gallery",
+      "type": "edit",
+      "user": "Dangdo24",
+      "comment": "/* Miscellaneous */",
+      "timestamp": "2026-12-19T07:05:17Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mangle%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3582984",
+      "title": "Freddy Fazbear/Gallery",
+      "type": "edit",
+      "user": "Dangdo24",
+      "comment": "/* Merchandise */",
+      "timestamp": "2026-12-19T07:03:22Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3582982",
       "title": "Five Nights at Freddy's: The Ultimate Guide",
@@ -102,54 +150,6 @@
       "timestamp": "2026-12-18T17:33:01Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/One_Night_at_Flumpty's",
       "summary": "One Night at Flumpty's, abbreviated as ONaF, is a point-and-click Five Nights at Freddy's parody created by Jonochrome, featuring a cast of original cartoon characters.  It is the first installment of the One Night at Flumpty's…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582936",
-      "title": "Five Nights at Freddy's 3 (Film)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3547867|3547867]] by [[Special:Contributions/RestfulMallard164|RestfulMallard164]] ([[User talk:RestfulMallard164|talk]])",
-      "timestamp": "2026-12-18T14:48:56Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_3_(Film)",
-      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3582934",
-      "title": "Welcome Show Animatronics",
-      "type": "edit",
-      "user": "EntrancedOtter911",
-      "comment": "",
-      "timestamp": "2026-12-18T14:41:02Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Welcome_Show_Animatronics",
-      "summary": "The Welcome Show animatronics are old, sessile animatronics created by Edwin Murray that first appeared in Five Nights at Freddy's: Secret of the Mimic during the \"Demo-tronic Welcome Show\" sequence and throughout the game.  The…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3582931",
-      "title": "Five Nights at Freddy's: The Ride",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "",
-      "timestamp": "2026-12-18T06:04:27Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Ride",
-      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3582930",
-      "title": "Michael Afton",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "Unfortunately not confirmed",
-      "timestamp": "2026-12-18T05:27:51Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
-      "summary": "Michael Afton, also nicknamed \"Eggs Benedict\" by the HandUnit, is the main protagonist of Five Nights at Freddy's: Sister Location.  He is also the eldest son of Fazbear Entertainment's co-founder and serial killer William Afton…",
       "tag": "Character",
       "ai": false
     }
