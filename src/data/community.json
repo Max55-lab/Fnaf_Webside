@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-20T16:51:54.141Z",
+  "generatedAt": "2026-12-20T21:07:26.276Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541363,
+    "edits": 3541365,
     "activeUsers": 163,
     "images": 46603
   },
   "items": [
+    {
+      "id": "3583075",
+      "title": "Orville Elephant/Trivia",
+      "type": "edit",
+      "user": "Lucasaurus Rex",
+      "comment": "",
+      "timestamp": "2026-12-20T18:50:32Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Orville_Elephant%2FTrivia",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3583073",
       "title": "Art with Edge, Five Nights at Freddy's",
@@ -138,18 +150,6 @@
       "timestamp": "2026-12-20T01:47:11Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Security_Breach_Files_Updated_Edition",
       "summary": "Five Nights at Freddy's: Security Breach Files Updated Edition is a Five Nights at Freddy's guidebook, serving an updated version of Five Nights at Freddy's: Security Breach Files, written by Scott Cawthon and published by…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583048",
-      "title": "DJ Sterf",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:46:59Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/DJ_Sterf",
-      "summary": "Sterling C.  Franklin, known online as DJ Sterf, (born April 1, 1983) is an American programmer, minister, author, and YouTuber known for his videos and contributions to the Five Nights at Freddy's franchise, among other content.",
       "tag": "Character",
       "ai": false
     }
