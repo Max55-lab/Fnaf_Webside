@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-20T03:44:46.771Z",
+  "generatedAt": "2026-12-20T11:40:07.950Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541347,
-    "activeUsers": 165,
-    "images": 46599
+    "edits": 3541358,
+    "activeUsers": 163,
+    "images": 46603
   },
   "items": [
+    {
+      "id": "3583068",
+      "title": "Vanessa/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-20T09:15:49Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583066",
+      "title": "Art with Edge, Five Nights at Freddy's",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-20T04:50:10Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Art_with_Edge%2C_Five_Nights_at_Freddy's",
+      "summary": "Art with Edge, Five Nights at Freddy's is an activity coloring book published by Crayola LLC on November 17, 2018, via paperback, as the first coloring book in the Five Nights at Freddy's series.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583058",
       "title": "Left Hall/Gallery",
@@ -126,30 +150,6 @@
       "timestamp": "2026-12-20T01:46:40Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_(Series)",
       "summary": "Five Nights at Freddy's: The Freddy Files is a series of guidebooks that archive most descriptions and lore about the Five Nights at Freddy's franchise, written by Scott Cawthon and Scholastic Inc.  So far, there are a total of…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583045",
-      "title": "Chica the Chicken/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:46:25Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583044",
-      "title": "Bonnie the Rabbit/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:46:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
       "ai": false
     }
