@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-20T11:40:07.950Z",
+  "generatedAt": "2026-12-20T16:51:54.141Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541358,
+    "edits": 3541363,
     "activeUsers": 163,
     "images": 46603
   },
   "items": [
+    {
+      "id": "3583073",
+      "title": "Art with Edge, Five Nights at Freddy's",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-20T15:14:22Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Art_with_Edge%2C_Five_Nights_at_Freddy's",
+      "summary": "Art with Edge, Five Nights at Freddy's is an activity coloring book published by Crayola LLC on November 17, 2018, via paperback, as the first art activity book in the Five Nights at Freddy's series.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583072",
+      "title": "Five Nights at Freddy's (Franchise)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "/* Miscellaneous Books */",
+      "timestamp": "2026-12-20T15:01:23Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
+      "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583070",
+      "title": "Orville Elephant",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3548000|3548000]] by [[Special:Contributions/MatTamDude|MatTamDude]] ([[User talk:MatTamDude|talk]])",
+      "timestamp": "2026-12-20T14:28:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Orville_Elephant",
+      "summary": "Orville Elephant is an animatronic and a member of the Mediocre Melodies.  He makes his first debut in Freddy Fazbear's Pizzeria Simulator.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583068",
       "title": "Vanessa/Gallery",
@@ -19,18 +55,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583066",
-      "title": "Art with Edge, Five Nights at Freddy's",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T04:50:10Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Art_with_Edge%2C_Five_Nights_at_Freddy's",
-      "summary": "Art with Edge, Five Nights at Freddy's is an activity coloring book published by Crayola LLC on November 17, 2018, via paperback, as the first coloring book in the Five Nights at Freddy's series.",
-      "tag": "Character",
       "ai": false
     },
     {
@@ -126,30 +150,6 @@
       "timestamp": "2026-12-20T01:46:59Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/DJ_Sterf",
       "summary": "Sterling C.  Franklin, known online as DJ Sterf, (born April 1, 1983) is an American programmer, minister, author, and YouTuber known for his videos and contributions to the Five Nights at Freddy's franchise, among other content.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583047",
-      "title": "Burntrap",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:46:49Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
-      "summary": "Burntrap is the tertiary antagonist of Five Nights at Freddy's: Security Breach.  He is an animatronic of enigmatic origin who resided in the underground ruins of Freddy Fazbear's Pizza Place, appearing in the base game's \"Burn…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583046",
-      "title": "Five Nights at Freddy's: The Freddy Files (Series)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:46:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Freddy_Files_(Series)",
-      "summary": "Five Nights at Freddy's: The Freddy Files is a series of guidebooks that archive most descriptions and lore about the Five Nights at Freddy's franchise, written by Scott Cawthon and Scholastic Inc.  So far, there are a total of…",
       "tag": "Character",
       "ai": false
     }
