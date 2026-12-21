@@ -1,24 +1,96 @@
 {
-  "generatedAt": "2026-12-21T04:03:13.639Z",
+  "generatedAt": "2026-12-21T14:17:46.157Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541381,
-    "activeUsers": 163,
-    "images": 46615
+    "edits": 3541421,
+    "activeUsers": 157,
+    "images": 46625
   },
   "items": [
     {
-      "id": "3583105",
+      "id": "3583133",
+      "title": "Hardmode Animatronics",
+      "type": "edit",
+      "user": "Ender01o",
+      "comment": "",
+      "timestamp": "2026-12-21T13:45:41Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Hardmode_Animatronics",
+      "summary": "The hardmode animatronics are recolored animatronic counterparts who appeared in Five Nights at Freddy's: Help Wanted, exclusive to blacklight modes.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583127",
+      "title": "Vanessa/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-21T12:34:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583117",
+      "title": "Minireena/Trivia",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "",
+      "timestamp": "2026-12-21T06:23:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Minireena%2FTrivia",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583116",
+      "title": "Endoskeletons",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "They’re not changed they’re still the same and fixed grammar",
+      "timestamp": "2026-12-21T06:16:06Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Endoskeletons",
+      "summary": "A clean render of Endo-01 from the first game, seen in the first game's box art.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583115",
+      "title": "Funtime Animatronics",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "Added onto their colors",
+      "timestamp": "2026-12-21T05:20:58Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Funtime_Animatronics",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583114",
       "title": "The Official Five Nights at Freddy's Coloring Book",
       "type": "edit",
       "user": "ViolettSmith",
       "comment": "",
-      "timestamp": "2026-12-21T03:26:53Z",
+      "timestamp": "2026-12-21T04:04:48Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_Coloring_Book",
       "summary": "The Official Five Nights at Freddy's Coloring Book is an activity coloring book by Scott Cawthon, with artwork by Claudia Schröder, and published by Scholastic Corp.  on January 5, 2021, via paperback, as the second art activity…",
       "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3583113",
+      "title": "The Official Five Nights at Freddy's How to Draw",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-21T04:04:24Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_How_to_Draw",
+      "summary": "The Official Five Nights at Freddy's How to Draw is an activity drawing guidebook by Scott Cawthon, with artwork by Claudia Schröder, and published by Scholastic Corp.  on January 4, 2022, via paperback, as the third art activity…",
+      "tag": "Character",
       "ai": false
     },
     {
@@ -78,78 +150,6 @@
       "timestamp": "2026-12-20T14:28:44Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Orville_Elephant",
       "summary": "Orville Elephant is an animatronic and a member of the Mediocre Melodies.  He makes his first debut in Freddy Fazbear's Pizzeria Simulator.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583068",
-      "title": "Vanessa/Gallery",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "",
-      "timestamp": "2026-12-20T09:15:49Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583058",
-      "title": "Left Hall/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3547966|3547966]] by [[Special:Contributions/Shadow Cloud777|Shadow Cloud777]] ([[User talk:Shadow Cloud777|talk]])",
-      "timestamp": "2026-12-20T01:55:23Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Left_Hall%2FGallery",
-      "summary": "This is a gallery sub-page related to the Left Hall from Five Nights at Freddy's 4.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583057",
-      "title": "Five Nights at Freddy's: Ultimate Guide Version 2.0",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Last update just so it smoothly takes the user to the section below, instead of loading a redirect page.",
-      "timestamp": "2026-12-20T01:54:03Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Ultimate_Guide_Version_2.0",
-      "summary": "Five Nights at Freddy's: Ultimate Guide Version 2. 0 is a Five Nights at Freddy's guidebook, serving an updated version of Five Nights at Freddy's: The Ultimate Guide, written by Scott Cawthon, Scholastic Corp.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583053",
-      "title": "Chica's Secret Party",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Changed redirect target from [[Five Nights at Freddy's Ultimate Guide Version 2.0#Chica's Secret Party]] to [[Five Nights at Freddy's: Ultimate Guide Version 2.0#Chica's Secret Party]]",
-      "timestamp": "2026-12-20T01:48:31Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica's_Secret_Party",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583052",
-      "title": "Five Nights at Freddy's Ultimate Guide 2.0",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Changed redirect target from [[Five Nights at Freddy's Ultimate Guide Version 2.0]] to [[Five Nights at Freddy's: Ultimate Guide Version 2.0]]",
-      "timestamp": "2026-12-20T01:48:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Ultimate_Guide_2.0",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583051",
-      "title": "Macky Pamintuan",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:47:46Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Macky_Pamintuan",
-      "summary": "Macky Pamintuan is an official graphic novel artist hired by Scott Cawthon to work as an illustrator for the Five Nights at Freddy's franchise.",
       "tag": "Character",
       "ai": false
     }
