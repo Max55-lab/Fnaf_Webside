@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-20T21:07:26.276Z",
+  "generatedAt": "2026-12-21T04:03:13.639Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3086,
-    "edits": 3541365,
+    "edits": 3541381,
     "activeUsers": 163,
-    "images": 46603
+    "images": 46615
   },
   "items": [
+    {
+      "id": "3583105",
+      "title": "The Official Five Nights at Freddy's Coloring Book",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-21T03:26:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_Coloring_Book",
+      "summary": "The Official Five Nights at Freddy's Coloring Book is an activity coloring book by Scott Cawthon, with artwork by Claudia Schröder, and published by Scholastic Corp.  on January 5, 2021, via paperback, as the second art activity…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3583092",
+      "title": "Claudia Schröder",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-21T03:22:09Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Claudia_Schr%C3%B6der",
+      "summary": "Claudia Schröder, also known as PinkyPills online, is a freelance artist who formerly illustrated and designed characters for the Five Nights at Freddy's franchise.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583075",
       "title": "Orville Elephant/Trivia",
@@ -126,30 +150,6 @@
       "timestamp": "2026-12-20T01:47:46Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Macky_Pamintuan",
       "summary": "Macky Pamintuan is an official graphic novel artist hired by Scott Cawthon to work as an illustrator for the Five Nights at Freddy's franchise.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583050",
-      "title": "Scholastic Corp.",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:47:20Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scholastic_Corp.",
-      "summary": "Scholastic Corporation, also known simply as Scholastic and formally as Scholastic, Inc. , is a publishing and distribution company for books, comics, and educational material.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583049",
-      "title": "Five Nights at Freddy's: Security Breach Files Updated Edition",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-20T01:47:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Security_Breach_Files_Updated_Edition",
-      "summary": "Five Nights at Freddy's: Security Breach Files Updated Edition is a Five Nights at Freddy's guidebook, serving an updated version of Five Nights at Freddy's: Security Breach Files, written by Scott Cawthon and published by…",
       "tag": "Character",
       "ai": false
     }
