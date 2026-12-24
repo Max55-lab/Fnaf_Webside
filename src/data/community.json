@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-23T22:36:08.903Z",
+  "generatedAt": "2026-12-24T04:57:25.531Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541613,
+    "edits": 3541617,
     "activeUsers": 158,
     "images": 46697
   },
   "items": [
+    {
+      "id": "3583328",
+      "title": "FNaF World",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3548256|3548256]] by [[Special:Contributions/MatureBison381|MatureBison381]] ([[User talk:MatureBison381|talk]])",
+      "timestamp": "2026-12-24T02:51:18Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNaF_World",
+      "summary": "FNaF World, fully titled Five Nights at Freddy's World and also known as FNaF World 1, is an independent fantasy role-playing adventure game developed and published by Scottgames, LLC, which released on January 21, 2016, for…",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583325",
       "title": "YouTubers",
@@ -138,18 +150,6 @@
       "timestamp": "2026-12-23T04:25:58Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Anderson",
       "summary": "Mike Anderson is an official artist hired by Scott Cawthon commissioned for the Five Nights at Freddy's franchise.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583304",
-      "title": "Hex: Parts & Service",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-23T03:59:00Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Hex%3A_Parts_%26_Service",
-      "summary": "Hex: Parts & Service are collectible magnetic and tradition plushies, pins, and other apparel based on the Five Nights at Freddy's characters, created by Hex.",
       "tag": "Character",
       "ai": false
     }
