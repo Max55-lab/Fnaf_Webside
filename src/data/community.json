@@ -1,14 +1,122 @@
 {
-  "generatedAt": "2026-12-24T13:17:08.793Z",
+  "generatedAt": "2026-12-24T22:30:08.808Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541643,
+    "edits": 3541659,
     "activeUsers": 159,
-    "images": 46697
+    "images": 46698
   },
   "items": [
+    {
+      "id": "3583367",
+      "title": "Living Room",
+      "type": "edit",
+      "user": "Mark play mediatek 2.0",
+      "comment": "/* Gameplay */",
+      "timestamp": "2026-12-24T21:41:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Living_Room",
+      "summary": "This article refers to content related to an upcoming or planned project.  NOTE: Anything that is added to the article without a reliable source may be deleted without warning.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583366",
+      "title": "Foxy the Pirate (Film)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3548297|3548297]] by [[Special:Contributions/Fnaffannnnn|Fnaffannnnn]] ([[User talk:Fnaffannnnn|talk]])",
+      "timestamp": "2026-12-24T21:20:52Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Foxy_the_Pirate_(Film)",
+      "summary": "Foxy the Pirate is a major antagonist in the 2023 film Five Nights at Freddy's and a minor character in the 2025 film Five Nights at Freddy's 2.  He is the third version of the Foxy the Pirate character and was the pirate…",
+      "tag": "Film",
+      "ai": false
+    },
+    {
+      "id": "3583364",
+      "title": "Sideshow",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Physical Appearance */",
+      "timestamp": "2026-12-24T20:09:29Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Sideshow",
+      "summary": "The contents of this article or section are from a non-canon source, and thus, have no bearing on the official lore of the series.",
+      "tag": "Lore",
+      "ai": false
+    },
+    {
+      "id": "3583363",
+      "title": "The Official Five Nights at Freddy's Glow-in-the-Dark Coloring Book",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Trivia */",
+      "timestamp": "2026-12-24T20:05:58Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_Glow-in-the-Dark_Coloring_Book",
+      "summary": "The Official Five Nights at Freddy's Glow-in-the-Dark Coloring Book is an activity coloring book by Scott Cawthon, with line art by Artful Doodlers Ltd, and published by Scholastic Corp.  on August 6, 2024, via paperback, as the…",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3583361",
+      "title": "Rosie Porkchop",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-24T19:33:13Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Rosie_Porkchop",
+      "summary": "Rosie Porkchop is the antagonist of Together Forever, the third story of Fazbear Frights 10: Friendly Face.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583359",
+      "title": "Newspaper Clippings",
+      "type": "edit",
+      "user": "Spongebobguy 2",
+      "comment": "",
+      "timestamp": "2026-12-24T19:25:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Newspaper_Clippings",
+      "summary": "This article is disorganized, lacking content, containing low-quality images, etc.  It requires cleanup to bring higher quality to the article's standards.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583356",
+      "title": "Freddy Fazbear's Pizza (American Dream)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-24T18:06:43Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear's_Pizza_(American_Dream)",
+      "summary": "This article refers to content related to an upcoming or planned project.  NOTE: Anything that is added to the article without a reliable source may be deleted without warning.",
+      "tag": "Location",
+      "ai": false
+    },
+    {
+      "id": "3583354",
+      "title": "Scottgames, LLC",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "He's attached to Funtime Freddy's hand, can’t you see him??",
+      "timestamp": "2026-12-24T17:24:50Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
+      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583352",
+      "title": "Dittophobia",
+      "type": "edit",
+      "user": "BrainyMarten934",
+      "comment": "/* Characters */",
+      "timestamp": "2026-12-24T13:56:45Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dittophobia",
+      "summary": "Dittophobia is the third story of Tales from the Pizzaplex 8: B7-2 and chronologically the Tales from the Pizzaplex series' 24th and final story.  It was written by Andrea Waggener and illustrated and colored by Mike Anderson.",
+      "tag": "Location",
+      "ai": false
+    },
     {
       "id": "3583351",
       "title": "Molten Freddy/Trivia",
@@ -19,18 +127,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Molten_Freddy%2FTrivia",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583350",
-      "title": "Scottgames, LLC",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "Bon-Bon is also shown in her hair",
-      "timestamp": "2026-12-24T07:10:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
-      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
-      "tag": "Game",
       "ai": false
     },
     {
@@ -54,102 +150,6 @@
       "timestamp": "2026-12-24T06:52:33Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Other_Contributors",
       "summary": "Other contributors to the Five Nights at Freddy's franchise without their own pages.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583347",
-      "title": "Mike Anderson",
-      "type": "edit",
-      "user": "William B Afton",
-      "comment": "Updating credits",
-      "timestamp": "2026-12-24T06:50:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Anderson",
-      "summary": "Mike Anderson is an official artist hired by Scott Cawthon commissioned for the Five Nights at Freddy's franchise.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583345",
-      "title": "Endoskeletons",
-      "type": "edit",
-      "user": "ObsessedSupporter89",
-      "comment": "Just like the Classics are the Withereds we know that Molten Freddy is the remains of Ennard so this is frankly unnecessary and irrelevant",
-      "timestamp": "2026-12-24T06:46:46Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Endoskeletons",
-      "summary": "A clean render of Endo-01 from the first game, seen in the first game's box art.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583344",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 3",
-      "type": "edit",
-      "user": "William B Afton",
-      "comment": "Fixed the order of stories as how they appear in the graphic novel",
-      "timestamp": "2026-12-24T06:46:03Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._3",
-      "summary": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol.  3 is a horror anthology graphic novel adaptation of Tales from the Pizzaplex stories, originally written by Scott Cawthon, Kelly Parra, and Andrea…",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583343",
-      "title": "Minor Characters (disambiguation)",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "",
-      "timestamp": "2026-12-24T06:43:00Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Minor_Characters_(disambiguation)",
-      "summary": "This article is a disambiguation page for Minor Characters.  The following is a list of links to pages that might share the same title.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583342",
-      "title": "Newspaper Clippings",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "",
-      "timestamp": "2026-12-24T06:41:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Newspaper_Clippings",
-      "summary": "This article is disorganized, lacking content, containing low-quality images, etc.  It requires cleanup to bring higher quality to the article's standards.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583339",
-      "title": "The Mimic Epilogues",
-      "type": "edit",
-      "user": "William B Afton",
-      "comment": "Making changes to account for official name",
-      "timestamp": "2026-12-24T06:26:00Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic_Epilogues",
-      "summary": "The Mimic Epilogues are epilogues featured at the end of every Tales from the Pizzaplex book, each telling one part of a overarching story, revolving around a terrible incident that happened during the construction of Freddy…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583334",
-      "title": "Five Nights at Freddy's: Tales from the Pizzaplex Graphic Novel Collection Vol. 4",
-      "type": "edit",
-      "user": "William B Afton",
-      "comment": "Also fixing this idk why this page hates me so",
-      "timestamp": "2026-12-24T06:15:28Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Tales_from_the_Pizzaplex_Graphic_Novel_Collection_Vol._4",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583328",
-      "title": "FNaF World",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3548256|3548256]] by [[Special:Contributions/MatureBison381|MatureBison381]] ([[User talk:MatureBison381|talk]])",
-      "timestamp": "2026-12-24T02:51:18Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNaF_World",
-      "summary": "FNaF World, fully titled Five Nights at Freddy's World and also known as FNaF World 1, is an independent fantasy role-playing adventure game developed and published by Scottgames, LLC, which released on January 21, 2016, for…",
       "tag": "Character",
       "ai": false
     }
