@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-12-26T12:28:29.385Z",
+  "generatedAt": "2026-12-26T21:24:51.781Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541723,
+    "edits": 3541754,
     "activeUsers": 154,
-    "images": 46716
+    "images": 46731
   },
   "items": [
+    {
+      "id": "3583468",
+      "title": "Glitchtrap",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "Cleaned up the speculations from all the bias, contradicting, wrong, useless and downright confusing points. Created a Trivia area because there wasn't one already and there were just facts in the speculation area.  Also added a few points myself. This took hours. I am tired. Violettt please dont revert if something is wrong i am begging you",
+      "timestamp": "2026-12-26T20:14:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap",
+      "summary": "Glitchtrap, known in game as The Anomaly, is a secondary antagonist of the Steel Wool series of the Five Nights at Freddy's franchise.  It is the main antagonist of the Five Nights at Freddy's: Help Wanted duology, as well as the…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583467",
+      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "",
+      "timestamp": "2026-12-26T18:55:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
+      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583463",
+      "title": "Springlock Suits",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "Removed most of the speculatory stuff within the main article, facts and heavy implications should be primarily used.",
+      "timestamp": "2026-12-26T17:27:42Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Springlock_Suits",
+      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583462",
+      "title": "Fruity Maze",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "",
+      "timestamp": "2026-12-26T17:25:55Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze",
+      "summary": "Fruity Maze is one of the three important minigames to purchase and play in Freddy Fazbear's Pizzeria Simulator.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583459",
+      "title": "Glitchtrap/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-26T15:50:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583442",
+      "title": "Phineas Taggart",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Physical Appearance */",
+      "timestamp": "2026-12-26T15:35:19Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phineas_Taggart",
+      "summary": "Dr.  Phineas Taggart was a robotics scientist and a creator of the Stitchwraith from the Fazbear Frights series.",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3583427",
       "title": "Scottgames, LLC",
@@ -78,78 +150,6 @@
       "timestamp": "2026-12-25T22:25:51Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Primary_Control_Module",
       "summary": "Primary Control Module, or simply known The Control Module, is a location in Five Nights at Freddy's: Sister Location.  It is located at the center of Circus Baby's Entertainment and Rental and has crawl spaces leading to the…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583402",
-      "title": "Bonnie the Rabbit/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-25T21:50:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583397",
-      "title": "Delilah",
-      "type": "edit",
-      "user": "ClaireRE",
-      "comment": "/* Physical Appearance */",
-      "timestamp": "2026-12-25T21:04:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Delilah",
-      "summary": "Delilah is the protagonist of 1:35 A. M.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583396",
-      "title": "Vanessa/Gallery",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "",
-      "timestamp": "2026-12-25T20:59:31Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583391",
-      "title": "Bobbiedots",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Reverted edits by [[Special:Contributions/CoherentToad908|CoherentToad908]] ([[User talk:CoherentToad908|talk]]) to last revision by [[User:ViolettSmith|ViolettSmith]]",
-      "timestamp": "2026-12-25T18:48:26Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bobbiedots",
-      "summary": "An image of the First Generation and Second Generation Bobbiedots, Elizabeth and Gemini, from the cover of Tales from the Pizzaplex #5: The Bobbiedots Conclusion.",
-      "tag": "Location",
-      "ai": false
-    },
-    {
-      "id": "3583376",
-      "title": "Breaker Room",
-      "type": "edit",
-      "user": "KorkTG",
-      "comment": "Added SL Night 2 link in breaker room page",
-      "timestamp": "2026-12-25T15:28:33Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Breaker_Room",
-      "summary": "The Breaker Room is a room located on the other side of Ballora Gallery of Circus Baby's Entertainment and Rental in Five Nights at Freddy's: Sister Location.  From here, the player is assigned to power up the location while…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583375",
-      "title": "Corrupt Woodpecker",
-      "type": "edit",
-      "user": "Broimaghost",
-      "comment": "I'm assuming this was copy-pasted from the hedgehog version of the page?",
-      "timestamp": "2026-12-25T03:46:49Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Corrupt_Woodpecker",
-      "summary": "Corrupt Woodpecker is a West Forest enemy in POPGOES Arcade.  Corrupt Woodpecker+ is a powered-up version of Corrupt Woodpecker thanks to Dead King Freddy's death lasers.",
       "tag": "Character",
       "ai": false
     }
