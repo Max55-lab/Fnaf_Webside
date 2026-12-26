@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-25T22:29:34.697Z",
+  "generatedAt": "2026-12-26T04:41:01.115Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541690,
+    "edits": 3541714,
     "activeUsers": 158,
-    "images": 46701
+    "images": 46716
   },
   "items": [
+    {
+      "id": "3583427",
+      "title": "Scottgames, LLC",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-26T01:32:09Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
+      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583426",
+      "title": "Five Nights at Freddy's 2 (Film)/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "/* Behind-the-Scenes */",
+      "timestamp": "2026-12-26T00:24:09Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2_(Film)%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Film",
+      "ai": false
+    },
+    {
+      "id": "3583424",
+      "title": "Security Mask",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-25T23:50:58Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Security_Mask",
+      "summary": "The Security Mask is an advanced headset that allows the wearer to interface with the Virtual Augmented Neural Network Integration unit, or V. A.",
+      "tag": "Location",
+      "ai": false
+    },
+    {
+      "id": "3583408",
+      "title": "THE JOY OF CREATION/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "I'm honestly shocked this wasn't added back in August 2024.",
+      "timestamp": "2026-12-25T23:05:30Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/THE_JOY_OF_CREATION%2FGallery",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583406",
+      "title": "MyPOPGOES/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "/* Miscellaneous */",
+      "timestamp": "2026-12-25T22:58:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/MyPOPGOES%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3583403",
       "title": "Primary Control Module",
@@ -31,30 +91,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583401",
-      "title": "Scottgames, LLC",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-25T21:50:15Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
-      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583399",
-      "title": "Security Mask",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "Removed non AR Mask stuff",
-      "timestamp": "2026-12-25T21:32:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Security_Mask",
-      "summary": "The Security Mask is an advanced headset that allows the wearer to interface with the Virtual Augmented Neural Network Integration unit, or V. A.",
-      "tag": "Location",
       "ai": false
     },
     {
@@ -114,42 +150,6 @@
       "timestamp": "2026-12-25T03:46:49Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Corrupt_Woodpecker",
       "summary": "Corrupt Woodpecker is a West Forest enemy in POPGOES Arcade.  Corrupt Woodpecker+ is a powered-up version of Corrupt Woodpecker thanks to Dead King Freddy's death lasers.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583374",
-      "title": "Corrupt Hedgehog",
-      "type": "edit",
-      "user": "Broimaghost",
-      "comment": "Source edit",
-      "timestamp": "2026-12-25T03:31:16Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Corrupt_Hedgehog",
-      "summary": "Corrupt Hedgehog is a West Forest enemy in POPGOES Arcade.  Corrupt Hedgehog+ is a powered-up version of Corrupt Hedgehog thanks to Dead King Freddy's death lasers.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583373",
-      "title": "Corrupt Cat",
-      "type": "edit",
-      "user": "Broimaghost",
-      "comment": "I'm assuming this was copy-pasted from the bird version of the page?",
-      "timestamp": "2026-12-25T02:48:25Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Corrupt_Cat",
-      "summary": "Corrupt Cat is a West Forest enemy in POPGOES Arcade.  Corrupt Cat+ is a powered-up version of Corrupt Cat thanks to Dead King Freddy's death lasers.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583372",
-      "title": "Corrupt Boar",
-      "type": "edit",
-      "user": "Broimaghost",
-      "comment": "",
-      "timestamp": "2026-12-25T02:35:12Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Corrupt_Boar",
-      "summary": "Corrupt Boar is a South Forest enemy in POPGOES Arcade.  Corrupt Boar+ is a powered-up version of Corrupt Boar thanks to Dead King Freddy's death lasers.",
       "tag": "Character",
       "ai": false
     }
