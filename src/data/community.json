@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-27T04:27:08.306Z",
+  "generatedAt": "2026-12-27T12:41:51.148Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541763,
-    "activeUsers": 154,
-    "images": 46731
+    "edits": 3541793,
+    "activeUsers": 152,
+    "images": 46744
   },
   "items": [
+    {
+      "id": "3583502",
+      "title": "Vanessa/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-27T10:50:17Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583501",
+      "title": "Glitchtrap/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-27T10:48:55Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583495",
+      "title": "Security Mask",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-27T10:35:06Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Security_Mask",
+      "summary": "The Security Mask is an advanced headset that allows the wearer to interface with the Virtual Augmented Neural Network Integration unit, or V. A.",
+      "tag": "Location",
+      "ai": false
+    },
+    {
+      "id": "3583493",
+      "title": "Hudson",
+      "type": "edit",
+      "user": "Ireallydontknow31415926",
+      "comment": "Foster would have been his mother's maiden name or married name.",
+      "timestamp": "2026-12-27T07:50:40Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Hudson",
+      "summary": "Hudson is the main protagonist of What We Found, the third story of Fazbear Frights #8: Gumdrop Angel.  He's a severely traumatized young man who struggles to move on after his abusive step-father and neglectful mother are both…",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583492",
+      "title": "Five Nights at Freddy's: Survival Logbook",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-27T05:52:00Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Survival_Logbook",
+      "summary": "Five Nights at Freddy's: Survival Logbook is an activity book written by Scott Cawthon, with illustrations by Glass House Graphics, and published by Scholastic Corp.  on December 26, 2017, via hardcover.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583478",
       "title": "Ennard/History",
@@ -91,66 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze",
       "summary": "Fruity Maze is one of the three important minigames to purchase and play in Freddy Fazbear's Pizzeria Simulator.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583459",
-      "title": "Glitchtrap/Gallery",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "",
-      "timestamp": "2026-12-26T15:50:44Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583442",
-      "title": "Phineas Taggart",
-      "type": "edit",
-      "user": "MatTamDude",
-      "comment": "/* Physical Appearance */",
-      "timestamp": "2026-12-26T15:35:19Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phineas_Taggart",
-      "summary": "Dr.  Phineas Taggart was a robotics scientist and a creator of the Stitchwraith from the Fazbear Frights series.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583427",
-      "title": "Scottgames, LLC",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-26T01:32:09Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
-      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583426",
-      "title": "Five Nights at Freddy's 2 (Film)/Gallery",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "/* Behind-the-Scenes */",
-      "timestamp": "2026-12-26T00:24:09Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2_(Film)%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Film",
-      "ai": false
-    },
-    {
-      "id": "3583424",
-      "title": "Security Mask",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "",
-      "timestamp": "2026-12-25T23:50:58Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Security_Mask",
-      "summary": "The Security Mask is an advanced headset that allows the wearer to interface with the Virtual Augmented Neural Network Integration unit, or V. A.",
-      "tag": "Location",
       "ai": false
     }
   ]
