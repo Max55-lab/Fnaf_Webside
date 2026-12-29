@@ -1,14 +1,98 @@
 {
-  "generatedAt": "2026-12-29T01:29:58.969Z",
+  "generatedAt": "2026-12-29T14:35:32.487Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541943,
-    "activeUsers": 152,
+    "edits": 3541970,
+    "activeUsers": 154,
     "images": 46769
   },
   "items": [
+    {
+      "id": "3583690",
+      "title": "Caution Bot",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "Undo revision [[Special:Diff/3548610|3548610]] by [[Special:Contributions/Amphigravityowls|Amphigravityowls]] ([[User talk:Amphigravityowls|talk]])",
+      "timestamp": "2026-12-29T13:05:56Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Caution_Bot",
+      "summary": "The Caution Bot, also unofficially known as the Wet Floor Bot, is a robotic wet floor sign located around Freddy Fazbear's Mega Pizzaplex.  It debuted in Five Nights at Freddy's: Security Breach and made another appearance in the…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583688",
+      "title": "Mac the Muscle",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "Reverted edit by [[Special:Contributions/RomanticHerring607|RomanticHerring607]] ([[User talk:RomanticHerring607|talk]]) to last revision by [[User:Starbear Ent.|Starbear Ent.]]",
+      "timestamp": "2026-12-29T11:21:58Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mac_the_Muscle",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583682",
+      "title": "5AM (FNaF: SB)",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "Reverted edit by [[Special:Contributions/FondPenguin350|FondPenguin350]] ([[User talk:FondPenguin350|talk]]) to last revision by [[User:MarvelDc2003|MarvelDc2003]]",
+      "timestamp": "2026-12-29T08:29:52Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/5AM_(FNaF%3A_SB)",
+      "summary": "5:00 AM is the seventh stage of Five Nights at Freddy's: Security Breach.  It begins after upgrading Freddy for the second time and ends after escaping to the Lobby Entrance.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583681",
+      "title": "1:35 A.M./Minor Characters",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "Reverted edits by [[Special:Contributions/FondPenguin350|FondPenguin350]] ([[User talk:FondPenguin350|talk]]) to last revision by [[User:Spencerman07|Spencerman07]]",
+      "timestamp": "2026-12-29T08:29:45Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/1%3A35_A.M.%2FMinor_Characters",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583670",
+      "title": "Big Top",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "Undo revision [[Special:Diff/3548592|3548592]] by [[Special:Contributions/SillyBlueGoofyPainter|SillyBlueGoofyPainter]] ([[User talk:SillyBlueGoofyPainter|talk]])",
+      "timestamp": "2026-12-29T06:29:50Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Big_Top",
+      "summary": "Big Top is a ticket booth animatronic that debuts in Five Nights at Freddy's: Secret of the Mimic as a secondary antagonist.  He is a rentable attraction made by Murray Co.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583669",
+      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
+      "type": "edit",
+      "user": "Jordan Simmon",
+      "comment": "Undo revision [[Special:Diff/3548593|3548593]] by [[Special:Contributions/Jordan Simmon|Jordan Simmon]] ([[User talk:Jordan Simmon|talk]])",
+      "timestamp": "2026-12-29T06:04:24Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
+      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583665",
+      "title": "Party Time Chica",
+      "type": "edit",
+      "user": "SillyBlueGoofyPainter",
+      "comment": "",
+      "timestamp": "2026-12-29T03:12:56Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Party_Time_Chica",
+      "summary": "Party Time Chica is a mascot suit that debuts in Five Nights at Freddy's: Secret of the Mimic as a suit that the Mimic wears.",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583658",
       "title": "Toy Freddy",
@@ -67,90 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_Dessert_Book",
       "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
       "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583651",
-      "title": "Springlock Monty",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:50:44Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Springlock_Monty",
-      "summary": "Springlock Monty is an alligator Springlock animatronic in Murray's Costume Manor.  He first appears in Five Nights at Freddy's: Secret of the Mimic as an empty springlock suit that Arnold can climb in, being the first known…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583649",
-      "title": "Research & Development",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:49:31Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Research_%26_Development",
-      "summary": "Research & Development or R&D is a location in Murray's Costume Manor.  It's where Edwin Murray was working on the Fazbear Project.",
-      "tag": "Location",
-      "ai": false
-    },
-    {
-      "id": "3583648",
-      "title": "Inventor's House",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:49:07Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Inventor's_House",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583647",
-      "title": "Five Nights at Freddy's: Secret of the Mimic/Updates",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:48:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Secret_of_the_Mimic%2FUpdates",
-      "summary": "This is a update log sub-page related to Five Nights at Freddy's: Secret of the Mimic.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583646",
-      "title": "Welcome Show Animatronics",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:48:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Welcome_Show_Animatronics",
-      "summary": "The Welcome Show animatronics are old, sessile animatronics created by Edwin Murray that first appeared in Five Nights at Freddy's: Secret of the Mimic during the \"Demo-tronic Welcome Show\" sequence and throughout the game.  The…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583644",
-      "title": "Bub",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:47:45Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bub",
-      "summary": "Bub is a dog animatronic in Murray's Costume Manor.  She first appears in Five Nights at Freddy's: Secret of the Mimic as an empty springlock suit that Arnold can climb in.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583643",
-      "title": "Murray Co.",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-28T23:47:04Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Murray_Co.",
-      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
-      "tag": "Wiki",
       "ai": false
     }
   ]
