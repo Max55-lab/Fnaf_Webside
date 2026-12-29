@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-29T14:35:32.487Z",
+  "generatedAt": "2026-12-29T23:07:02.432Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3541970,
+    "edits": 3542004,
     "activeUsers": 154,
     "images": 46769
   },
   "items": [
+    {
+      "id": "3583724",
+      "title": "The Mimic",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Since Mimic doesn't have a dedicated voice actor(s), it's simpler to just say Mimic mimics and link to the section on the page that lists who he has mimicked. I also removed the aka \"Old Endo.\" That's more of a descriptor used in the files than an alias.",
+      "timestamp": "2026-12-29T22:44:52Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
+      "summary": "The Mimic, also referred to as M2, is the main antagonist of the Steel Wool era of Five Nights at Freddy's video games.  M2 first debuts as the main antagonist in the RUIN DLC for Security Breach, and as the titular main…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583715",
+      "title": "Burntrap",
+      "type": "edit",
+      "user": "Aaron526",
+      "comment": "",
+      "timestamp": "2026-12-29T22:06:13Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+      "summary": "Burntrap is the tertiary antagonist of Five Nights at Freddy's: Security Breach.  He is an animatronic of enigmatic origin who resided in the underground ruins of Freddy Fazbear's Pizza Place, appearing in the base game's \"Burn…",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583713",
+      "title": "Ennard/History",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-29T19:59:24Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ennard%2FHistory",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583709",
+      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-29T18:06:40Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583696",
+      "title": "Five Nights at Freddy's (Franchise)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-29T15:30:39Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
+      "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
+      "tag": "Character",
+      "ai": false
+    },
     {
       "id": "3583690",
       "title": "Caution Bot",
@@ -70,18 +130,6 @@
       "ai": false
     },
     {
-      "id": "3583669",
-      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
-      "type": "edit",
-      "user": "Jordan Simmon",
-      "comment": "Undo revision [[Special:Diff/3548593|3548593]] by [[Special:Contributions/Jordan Simmon|Jordan Simmon]] ([[User talk:Jordan Simmon|talk]])",
-      "timestamp": "2026-12-29T06:04:24Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
-      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
       "id": "3583665",
       "title": "Party Time Chica",
       "type": "edit",
@@ -103,54 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Freddy",
       "summary": "Toy Freddy is a major antagonist and one of the toy animatronics of the Five Nights at Freddy's series, first appearing in Five Nights at Freddy's 2.  He is Freddy Fazbear's redesigned counterpart from the past and an improved…",
       "tag": "Merch",
-      "ai": false
-    },
-    {
-      "id": "3583657",
-      "title": "Phantom Mangle",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "Undo revision [[Special:Diff/3548581|3548581]] by [[Special:Contributions/ThrowAwayAcount12|ThrowAwayAcount12]] ([[User talk:ThrowAwayAcount12|talk]]) Vandalism",
-      "timestamp": "2026-12-29T00:51:16Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Mangle",
-      "summary": "Phantom Mangle is one of the secondary antagonists and six phantom animatronics who first appeared in Five Nights at Freddy's 3.  It is a hallucination of a burnt and damaged Mangle.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583654",
-      "title": "Springlock Suits",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "Missed one, pal.",
-      "timestamp": "2026-12-29T00:20:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Springlock_Suits",
-      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583653",
-      "title": "Five Nights at Freddy's Secret Artifacts: Confidential Evidence from the Archives of Fazbear Entertainment, Inc.",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-29T00:18:12Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Secret_Artifacts%3A_Confidential_Evidence_from_the_Archives_of_Fazbear_Entertainment%2C_Inc.",
-      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583652",
-      "title": "The Official Five Nights at Freddy's Dessert Book",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-29T00:02:32Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Official_Five_Nights_at_Freddy's_Dessert_Book",
-      "summary": "This article refers to an upcoming project in the Five Nights at Freddy's franchise.  NOTE: Anything that is added to the article without a reliable source may be removed without hesitation.",
-      "tag": "Book",
       "ai": false
     }
   ]
