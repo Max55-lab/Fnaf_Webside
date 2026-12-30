@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-30T05:01:17.684Z",
+  "generatedAt": "2026-12-30T13:42:05.608Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542015,
-    "activeUsers": 154,
+    "edits": 3542021,
+    "activeUsers": 159,
     "images": 46770
   },
   "items": [
+    {
+      "id": "3583740",
+      "title": "Toy Animatronics",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "",
+      "timestamp": "2026-12-30T06:38:00Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Animatronics",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3583738",
+      "title": "Posters",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "I'd be the first to say this page is formatted badly. Pat on the back for me!!! -- I moved everything back to galleries and ordered everything the best I could. I'll be back to finish the \"Promotional\" section, I have an idea for it and it's too late for me to care about doing it now.",
+      "timestamp": "2026-12-30T06:23:40Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Posters",
+      "summary": "A list of Posters based on or made for promotional images and artworks for games, books, films, or sold as merchandise.",
+      "tag": "Merch",
+      "ai": false
+    },
     {
       "id": "3583735",
       "title": "Five Nights at Freddy's 2: The Twisted Ones",
@@ -127,30 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
       "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583690",
-      "title": "Caution Bot",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "Undo revision [[Special:Diff/3548610|3548610]] by [[Special:Contributions/Amphigravityowls|Amphigravityowls]] ([[User talk:Amphigravityowls|talk]])",
-      "timestamp": "2026-12-29T13:05:56Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Caution_Bot",
-      "summary": "The Caution Bot, also unofficially known as the Wet Floor Bot, is a robotic wet floor sign located around Freddy Fazbear's Mega Pizzaplex.  It debuted in Five Nights at Freddy's: Security Breach and made another appearance in the…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583688",
-      "title": "Mac the Muscle",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "Reverted edit by [[Special:Contributions/RomanticHerring607|RomanticHerring607]] ([[User talk:RomanticHerring607|talk]]) to last revision by [[User:Starbear Ent.|Starbear Ent.]]",
-      "timestamp": "2026-12-29T11:21:58Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mac_the_Muscle",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
       "ai": false
     }
   ]
