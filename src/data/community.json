@@ -1,14 +1,98 @@
 {
-  "generatedAt": "2026-12-29T23:07:02.432Z",
+  "generatedAt": "2026-12-30T05:01:17.684Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542004,
+    "edits": 3542015,
     "activeUsers": 154,
-    "images": 46769
+    "images": 46770
   },
   "items": [
+    {
+      "id": "3583735",
+      "title": "Five Nights at Freddy's 2: The Twisted Ones",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Learned somethin'!",
+      "timestamp": "2026-12-30T04:25:13Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_2%3A_The_Twisted_Ones",
+      "summary": "Five Nights at Freddy's #2: The Twisted Ones, commonly abbreviated to FNaF: TTO or just TTO, is a horror mystery novel written by Scott Cawthon and Kira Breed-Wrisley and published by Scholastic Corp.  on June 27, 2017, via…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583734",
+      "title": "Toy Bonnie/Audio",
+      "type": "edit",
+      "user": "Raspbelle",
+      "comment": "Reverted edits by [[Special:Contributions/StatelyBison818|StatelyBison818]] ([[User talk:StatelyBison818|talk]]) to last revision by GoyangiStudios ([[w:c:dev:Rollback|script]])",
+      "timestamp": "2026-12-30T04:15:16Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Bonnie%2FAudio",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3583731",
+      "title": "Five Nights at Freddy's: The Art and Making of the Movies",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-30T03:18:51Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_The_Art_and_Making_of_the_Movies",
+      "summary": "Five Nights at Freddy's: The Art and Making of the Movies is a film art book written by Scott Cawthon and Cala Spinner and published by Scholastic Corp.  on November 3, 2026, via hardcover, and November 17, 2026, via ebook.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583728",
+      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
+      "type": "edit",
+      "user": "Gonky1138",
+      "comment": "Scraptrap's art is the same",
+      "timestamp": "2026-12-30T01:04:01Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583727",
+      "title": "Big Top",
+      "type": "edit",
+      "user": "ObsessedSupporter89",
+      "comment": "It's confirmed that the Mimic is controlling Big Top so this speculation is unnecessary",
+      "timestamp": "2026-12-30T00:45:14Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Big_Top",
+      "summary": "Big Top is a ticket booth animatronic that debuts in Five Nights at Freddy's: Secret of the Mimic as a secondary antagonist.  He is a rentable attraction made by Murray Co.",
+      "tag": "Game",
+      "ai": false
+    },
+    {
+      "id": "3583726",
+      "title": "Newspaper Clippings",
+      "type": "edit",
+      "user": "Spongebobguy 2",
+      "comment": "Adjusted the styling to be more like that of the Film version of the page",
+      "timestamp": "2026-12-30T00:31:31Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Newspaper_Clippings",
+      "summary": "This article is disorganized, lacking content, containing low-quality images, etc.  It requires cleanup to bring higher quality to the article's standards.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583725",
+      "title": "Burntrap",
+      "type": "edit",
+      "user": "FredCat100",
+      "comment": "Unitalicized \"FNaF 3\"? That's what I call lazy. Fixed.",
+      "timestamp": "2026-12-29T23:15:26Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+      "summary": "Burntrap is the tertiary antagonist of Five Nights at Freddy's: Security Breach.  He is an animatronic of enigmatic origin who resided in the underground ruins of Freddy Fazbear's Pizza Place, appearing in the base game's \"Burn…",
+      "tag": "Game",
+      "ai": false
+    },
     {
       "id": "3583724",
       "title": "The Mimic",
@@ -22,18 +106,6 @@
       "ai": false
     },
     {
-      "id": "3583715",
-      "title": "Burntrap",
-      "type": "edit",
-      "user": "Aaron526",
-      "comment": "",
-      "timestamp": "2026-12-29T22:06:13Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
-      "summary": "Burntrap is the tertiary antagonist of Five Nights at Freddy's: Security Breach.  He is an animatronic of enigmatic origin who resided in the underground ruins of Freddy Fazbear's Pizza Place, appearing in the base game's \"Burn…",
-      "tag": "Game",
-      "ai": false
-    },
-    {
       "id": "3583713",
       "title": "Ennard/History",
       "type": "edit",
@@ -43,18 +115,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ennard%2FHistory",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583709",
-      "title": "Five Nights at Freddy's Character Encyclopedia: Updated and Expanded Edition",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-29T18:06:40Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_Character_Encyclopedia%3A_Updated_and_Expanded_Edition",
-      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
-      "tag": "Character",
       "ai": false
     },
     {
@@ -91,66 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mac_the_Muscle",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583682",
-      "title": "5AM (FNaF: SB)",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "Reverted edit by [[Special:Contributions/FondPenguin350|FondPenguin350]] ([[User talk:FondPenguin350|talk]]) to last revision by [[User:MarvelDc2003|MarvelDc2003]]",
-      "timestamp": "2026-12-29T08:29:52Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/5AM_(FNaF%3A_SB)",
-      "summary": "5:00 AM is the seventh stage of Five Nights at Freddy's: Security Breach.  It begins after upgrading Freddy for the second time and ends after escaping to the Lobby Entrance.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583681",
-      "title": "1:35 A.M./Minor Characters",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "Reverted edits by [[Special:Contributions/FondPenguin350|FondPenguin350]] ([[User talk:FondPenguin350|talk]]) to last revision by [[User:Spencerman07|Spencerman07]]",
-      "timestamp": "2026-12-29T08:29:45Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/1%3A35_A.M.%2FMinor_Characters",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583670",
-      "title": "Big Top",
-      "type": "edit",
-      "user": "Santademon",
-      "comment": "Undo revision [[Special:Diff/3548592|3548592]] by [[Special:Contributions/SillyBlueGoofyPainter|SillyBlueGoofyPainter]] ([[User talk:SillyBlueGoofyPainter|talk]])",
-      "timestamp": "2026-12-29T06:29:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Big_Top",
-      "summary": "Big Top is a ticket booth animatronic that debuts in Five Nights at Freddy's: Secret of the Mimic as a secondary antagonist.  He is a rentable attraction made by Murray Co.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583665",
-      "title": "Party Time Chica",
-      "type": "edit",
-      "user": "SillyBlueGoofyPainter",
-      "comment": "",
-      "timestamp": "2026-12-29T03:12:56Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Party_Time_Chica",
-      "summary": "Party Time Chica is a mascot suit that debuts in Five Nights at Freddy's: Secret of the Mimic as a suit that the Mimic wears.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583658",
-      "title": "Toy Freddy",
-      "type": "edit",
-      "user": "FredCat100",
-      "comment": "Undo revision [[Special:Diff/3548582|3548582]] by [[Special:Contributions/ThrowAwayAcount12|ThrowAwayAcount12]] ([[User talk:ThrowAwayAcount12|talk]]) Vandalism.",
-      "timestamp": "2026-12-29T00:51:50Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Freddy",
-      "summary": "Toy Freddy is a major antagonist and one of the toy animatronics of the Five Nights at Freddy's series, first appearing in Five Nights at Freddy's 2.  He is Freddy Fazbear's redesigned counterpart from the past and an improved…",
-      "tag": "Merch",
       "ai": false
     }
   ]
