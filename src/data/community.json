@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-31T05:05:03.593Z",
+  "generatedAt": "2026-12-31T13:55:49.437Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542043,
-    "activeUsers": 159,
+    "edits": 3542048,
+    "activeUsers": 155,
     "images": 46773
   },
   "items": [
+    {
+      "id": "3583769",
+      "title": "Posters",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-31T10:25:04Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Posters",
+      "summary": "A list of Posters based on or made for promotional images and artworks for games, books, films, or sold as merchandise.",
+      "tag": "Merch",
+      "ai": false
+    },
     {
       "id": "3583764",
       "title": "Bonnie the Rabbit/Trivia",
@@ -139,18 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_4%3A_Step_Closer",
       "summary": "Five Nights at Freddy's: Fazbear Frights #4: Step Closer, commonly shortened to just Fazbear Frights #4 or Step Closer, is a horror anthology novel written by Scott Cawthon, Elley Cooper, Kelly Parra, and Andrea Waggener and…",
       "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583746",
-      "title": "Fortnite x Five Nights at Freddy's",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-30T17:44:24Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fortnite_x_Five_Nights_at_Freddy's",
-      "summary": "This article focuses on content from an official video game crossover with Fortnite.  To learn more about the game, go to the Fortnite Wiki.",
-      "tag": "Character",
       "ai": false
     }
   ]
