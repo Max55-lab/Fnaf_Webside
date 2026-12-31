@@ -1,14 +1,110 @@
 {
-  "generatedAt": "2026-12-31T13:55:49.437Z",
+  "generatedAt": "2026-12-31T23:10:29.859Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542048,
+    "edits": 3542079,
     "activeUsers": 155,
-    "images": 46773
+    "images": 46778
   },
   "items": [
+    {
+      "id": "3583801",
+      "title": "The Mimic (Tales from the Pizzaplex)",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-31T21:29:37Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic_(Tales_from_the_Pizzaplex)",
+      "summary": "The Mimic is the main antagonist of the Tales from the Pizzaplex series.  It is an endoskeleton and A.",
+      "tag": "Book",
+      "ai": false
+    },
+    {
+      "id": "3583800",
+      "title": "Michael Afton",
+      "type": "edit",
+      "user": "EnixiKa",
+      "comment": "/* Trivia */",
+      "timestamp": "2026-12-31T20:07:48Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
+      "summary": "Michael Afton, also nicknamed \"Eggs Benedict\" by the HandUnit, is the main protagonist of Five Nights at Freddy's: Sister Location.  He is also the eldest son of Fazbear Entertainment's co-founder and serial killer William Afton…",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583794",
+      "title": "Unused and Removed Content (FFPS)",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-31T19:23:56Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Unused_and_Removed_Content_(FFPS)",
+      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583793",
+      "title": "Unreleased Projects",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-31T19:21:27Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Unreleased_Projects",
+      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583790",
+      "title": "Arcade Games",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "Undo revision [[Special:Diff/3548704|3548704]] by [[Special:Contributions/PersonalizedLemur336|PersonalizedLemur336]] ([[User talk:PersonalizedLemur336|talk]])",
+      "timestamp": "2026-12-31T18:46:20Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Arcade_Games",
+      "summary": "This article is disorganized, lacking content, containing low-quality images, etc.  It requires cleanup to bring higher quality to the article's standards.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583783",
+      "title": "Glitchtrap/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2026-12-31T17:01:04Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583778",
+      "title": "Sideshow",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-31T15:52:02Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Sideshow",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583776",
+      "title": "Rosie Porkchop",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2026-12-31T15:46:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Rosie_Porkchop",
+      "summary": "Beware that this page may contain spoilers for related material.  If you are new to anything, like if you have not played the games or read the books yet, please read at your own risk!",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3583769",
       "title": "Posters",
@@ -55,102 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Spring_Bonnie_(disambiguation)",
       "summary": "This article is a disambiguation page for Spring Bonnie.  The following is a list of links to pages that might share the same title.",
       "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583755",
-      "title": "Spring Bonnie",
-      "type": "edit",
-      "user": "RegalSkunk431",
-      "comment": "",
-      "timestamp": "2026-12-30T23:07:11Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Spring_Bonnie",
-      "summary": "This section archives a lot of theories and speculation, which usually occurs from pre-release media, or just things that are still unknown, so please keep that in mind while reading.  The page will continue to be updated with…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583754",
-      "title": "Pirate Captain",
-      "type": "edit",
-      "user": "MatTamDude",
-      "comment": "",
-      "timestamp": "2026-12-30T20:49:46Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Pirate_Captain",
-      "summary": "Pirate Captain, also known as Captain Cobalt, is an animatronic in Murray's Costume Manor.  He first appears in Five Nights at Freddy's: Secret of the Mimic as an animatronic Arnold builds.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583753",
-      "title": "Prize Room (FNaF: HW2)",
-      "type": "edit",
-      "user": "SoftballCatcher013",
-      "comment": "/* Unique Prizes */",
-      "timestamp": "2026-12-30T19:13:31Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Prize_Room_(FNaF%3A_HW2)",
-      "summary": "The Prize Room is a location in Five Nights at Freddy's: Help Wanted 2.  The room can be entered when beating any level successfully.",
-      "tag": "Game",
-      "ai": false
-    },
-    {
-      "id": "3583752",
-      "title": "Mike Anderson",
-      "type": "edit",
-      "user": "BrainyMarten934",
-      "comment": "/* Contributions */",
-      "timestamp": "2026-12-30T18:51:30Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Anderson",
-      "summary": "Mike Anderson is an official artist hired by Scott Cawthon commissioned for the Five Nights at Freddy's franchise.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583751",
-      "title": "Coryn MacPherson",
-      "type": "edit",
-      "user": "BrainyMarten934",
-      "comment": "/* Contributions */",
-      "timestamp": "2026-12-30T18:50:28Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Coryn_MacPherson",
-      "summary": "Coryn MacPherson is an official graphic novel artist hired by Scott Cawthon to work as an illustrator for the Five Nights at Freddy's franchise.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583750",
-      "title": "Five Nights at Freddy's: Fazbear Frights (Series)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-30T18:08:36Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_(Series)",
-      "summary": "Five Nights at Freddy's: Fazbear Frights is an anthology series of mystery horror novels in the Five Nights at Freddy's franchise.  The books are written by Scott Cawthon with various authors and published by Scholastic Inc.",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583749",
-      "title": "Five Nights at Freddy's (Franchise)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "/* ''Fazbear Frights'' */",
-      "timestamp": "2026-12-30T18:08:29Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
-      "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583748",
-      "title": "Five Nights at Freddy's: Fazbear Frights 4: Step Closer",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2026-12-30T18:07:48Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's%3A_Fazbear_Frights_4%3A_Step_Closer",
-      "summary": "Five Nights at Freddy's: Fazbear Frights #4: Step Closer, commonly shortened to just Fazbear Frights #4 or Step Closer, is a horror anthology novel written by Scott Cawthon, Elley Cooper, Kelly Parra, and Andrea Waggener and…",
-      "tag": "Book",
       "ai": false
     }
   ]
