@@ -1,24 +1,120 @@
 {
-  "generatedAt": "2027-01-01T14:32:09.525Z",
+  "generatedAt": "2027-01-01T23:15:46.475Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542139,
+    "edits": 3542176,
     "activeUsers": 152,
-    "images": 46783
+    "images": 46803
   },
   "items": [
     {
-      "id": "3583870",
+      "id": "3583914",
       "title": "Unreleased Projects",
       "type": "edit",
-      "user": "MatTamDude",
-      "comment": "/* Speculation */",
-      "timestamp": "2027-01-01T13:15:09Z",
+      "user": "ViolettSmith",
+      "comment": "Removing the citation since the post is misinterpreting Funko's listing.",
+      "timestamp": "2027-01-01T20:00:39Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Unreleased_Projects",
       "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
       "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583913",
+      "title": "Freddy Fazbear/Gallery",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "",
+      "timestamp": "2027-01-01T19:53:27Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583911",
+      "title": "Posters",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "",
+      "timestamp": "2027-01-01T19:50:37Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Posters",
+      "summary": "A list of Posters based on or made for promotional images and artworks for games, books, films, or sold as merchandise.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3583908",
+      "title": "The Puppet/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:30:05Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Puppet%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583907",
+      "title": "Cupcake Animatronics/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:29:48Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Cupcake_Animatronics%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583906",
+      "title": "Foxy the Pirate/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:29:30Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Foxy_the_Pirate%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583905",
+      "title": "Chica the Chicken/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:29:26Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583904",
+      "title": "Bonnie the Rabbit/Gallery",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:29:09Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583902",
+      "title": "Scottgames, LLC",
+      "type": "edit",
+      "user": "ViolettSmith",
+      "comment": "",
+      "timestamp": "2027-01-01T18:26:53Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scottgames%2C_LLC",
+      "summary": "Scottgames, LLC, often stylized as ScottGames and Scott Games, is an American video game development, publishing, and licensing company that was founded on June 30, 2015 by Scott Cawthon.  Despite the name being used as early as…",
+      "tag": "Game",
       "ai": false
     },
     {
@@ -31,18 +127,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Andrew",
       "summary": "Andrew, also known as the Shadow Child, is a major character who first appeared in the Stitchwraith Stingers as a ghost inside the Stitchwraith.  He is the main antagonist of The Man in Room 1280, the third story in Fazbear…",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583862",
-      "title": "Posters",
-      "type": "edit",
-      "user": "Flop69",
-      "comment": "",
-      "timestamp": "2027-01-01T12:35:48Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Posters",
-      "summary": "A list of Posters based on or made for promotional images and artworks for games, books, films, or sold as merchandise.",
-      "tag": "Merch",
       "ai": false
     },
     {
@@ -66,90 +150,6 @@
       "timestamp": "2027-01-01T02:58:42Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit",
       "summary": "Bonnie the Rabbit is one of the four original animatronics of Freddy Fazbear's Pizza and a major antagonist in the Five Nights at Freddy's series.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583829",
-      "title": "Jumpscares",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Undo revision [[Special:Diff/3548738|3548738]] by [[Special:Contributions/RealisticLyrebird975|RealisticLyrebird975]] ([[User talk:RealisticLyrebird975|talk]])",
-      "timestamp": "2027-01-01T02:31:43Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Jumpscares",
-      "summary": "This article is a disambiguation page for Jumpscares.  The following is a list of links to pages that might share the same title.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583822",
-      "title": "Phineas Taggart",
-      "type": "edit",
-      "user": "Takingsolace",
-      "comment": "",
-      "timestamp": "2027-01-01T01:40:49Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phineas_Taggart",
-      "summary": "Dr.  Phineas Taggart was a robotics scientist and a creator of the Stitchwraith from the Fazbear Frights series.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583818",
-      "title": "Fazbear Friendly Face",
-      "type": "edit",
-      "user": "Takingsolace",
-      "comment": "",
-      "timestamp": "2027-01-01T01:31:26Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Friendly_Face",
-      "summary": "Fazbear Friendly Face, shorted to simply the Friendly Face, is the titular hybrid animatronic in Friendly Face, the first story of Fazbear Frights 10: Friendly Face.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583816",
-      "title": "Five Nights at Freddy's (Franchise)",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "/* Gallery */",
-      "timestamp": "2027-01-01T01:25:13Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy's_(Franchise)",
-      "summary": "Five Nights at Freddy's, shortened as Five Nights, and abbreviated as FNaF, is an independent multimedia franchise created by Scott Cawthon that first started as a video game released on August 8, 2014.  The franchise has since…",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583815",
-      "title": "Freddy Fazbear (Interactive Novel)",
-      "type": "edit",
-      "user": "BrainyMarten934",
-      "comment": "/* The Week Before */",
-      "timestamp": "2027-01-01T00:29:28Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Freddy_Fazbear_(Interactive_Novel)",
-      "summary": "This article is disorganized, lacking content, containing low-quality images, etc.  It requires cleanup to bring higher quality to the article's standards.",
-      "tag": "Book",
-      "ai": false
-    },
-    {
-      "id": "3583814",
-      "title": "Phantom Foxy/Gallery",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2027-01-01T00:12:13Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Foxy%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583813",
-      "title": "Phantom Chica/Gallery",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2027-01-01T00:09:41Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Chica%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
       "ai": false
     }
