@@ -1,14 +1,62 @@
 {
-  "generatedAt": "2027-01-01T05:29:19.700Z",
+  "generatedAt": "2027-01-01T14:32:09.525Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542134,
-    "activeUsers": 155,
+    "edits": 3542139,
+    "activeUsers": 152,
     "images": 46783
   },
   "items": [
+    {
+      "id": "3583870",
+      "title": "Unreleased Projects",
+      "type": "edit",
+      "user": "MatTamDude",
+      "comment": "/* Speculation */",
+      "timestamp": "2027-01-01T13:15:09Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Unreleased_Projects",
+      "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583869",
+      "title": "Andrew",
+      "type": "edit",
+      "user": "Santademon",
+      "comment": "",
+      "timestamp": "2027-01-01T13:02:47Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Andrew",
+      "summary": "Andrew, also known as the Shadow Child, is a major character who first appeared in the Stitchwraith Stingers as a ghost inside the Stitchwraith.  He is the main antagonist of The Man in Room 1280, the third story in Fazbear…",
+      "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583862",
+      "title": "Posters",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2027-01-01T12:35:48Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Posters",
+      "summary": "A list of Posters based on or made for promotional images and artworks for games, books, films, or sold as merchandise.",
+      "tag": "Merch",
+      "ai": false
+    },
+    {
+      "id": "3583859",
+      "title": "Wooden Puppets",
+      "type": "edit",
+      "user": "Beans2017",
+      "comment": "The “a” wasn’t in the link and it said “nine hours ago” in its place when viewing on fandom but not whilst editing, this could be a visual error though.",
+      "timestamp": "2027-01-01T10:43:44Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Wooden_Puppets",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Wiki",
+      "ai": false
+    },
     {
       "id": "3583844",
       "title": "Bonnie the Rabbit",
@@ -42,18 +90,6 @@
       "timestamp": "2027-01-01T01:40:49Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phineas_Taggart",
       "summary": "Dr.  Phineas Taggart was a robotics scientist and a creator of the Stitchwraith from the Fazbear Frights series.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583820",
-      "title": "Wooden Puppets",
-      "type": "edit",
-      "user": "Takingsolace",
-      "comment": "",
-      "timestamp": "2027-01-01T01:34:22Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Wooden_Puppets",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Wiki",
       "ai": false
     },
@@ -113,42 +149,6 @@
       "comment": "",
       "timestamp": "2027-01-01T00:09:41Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Chica%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583812",
-      "title": "Fortnite x Five Nights at Freddy's",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "",
-      "timestamp": "2027-01-01T00:08:26Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fortnite_x_Five_Nights_at_Freddy's",
-      "summary": "This article focuses on content from an official video game crossover with Fortnite.  To learn more about the game, go to the Fortnite Wiki.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583811",
-      "title": "William Afton/Gallery",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2027-01-01T00:07:32Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton%2FGallery",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Character",
-      "ai": false
-    },
-    {
-      "id": "3583810",
-      "title": "Phantom Freddy/Gallery",
-      "type": "edit",
-      "user": "Amazing Train",
-      "comment": "",
-      "timestamp": "2027-01-01T00:06:15Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Freddy%2FGallery",
       "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
       "tag": "Character",
       "ai": false
