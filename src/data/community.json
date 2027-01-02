@@ -1,24 +1,48 @@
 {
-  "generatedAt": "2027-01-02T04:55:43.564Z",
+  "generatedAt": "2027-01-02T13:02:59.758Z",
   "source": "fandom-recentchanges",
   "ai": false,
   "stats": {
     "articles": 3088,
-    "edits": 3542180,
-    "activeUsers": 152,
+    "edits": 3542214,
+    "activeUsers": 151,
     "images": 46803
   },
   "items": [
     {
-      "id": "3583914",
+      "id": "3583946",
       "title": "Unreleased Projects",
       "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Removing the citation since the post is misinterpreting Funko's listing.",
-      "timestamp": "2027-01-01T20:00:39Z",
+      "user": "4ngryth3fan",
+      "comment": "",
+      "timestamp": "2027-01-02T11:05:20Z",
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Unreleased_Projects",
       "summary": "This article refers an idea or a list of content that has been scrapped for various reasons.  They can be presented in the decompiled files, concept designs, or other non-interactive media.",
       "tag": "Wiki",
+      "ai": false
+    },
+    {
+      "id": "3583945",
+      "title": "The Mimic/Gallery",
+      "type": "edit",
+      "user": "Flop69",
+      "comment": "",
+      "timestamp": "2027-01-02T10:01:36Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic%2FGallery",
+      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
+      "tag": "Character",
+      "ai": false
+    },
+    {
+      "id": "3583939",
+      "title": "Mystery Minis",
+      "type": "edit",
+      "user": "NagisaKinnie",
+      "comment": "",
+      "timestamp": "2027-01-02T05:33:01Z",
+      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mystery_Minis",
+      "summary": "A list of collectible mystery minis of characters from the Five Nights at Freddy's franchise, that were released in 2016 and designed by Funko Inc.",
+      "tag": "Merch",
       "ai": false
     },
     {
@@ -127,30 +151,6 @@
       "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Andrew",
       "summary": "Andrew, also known as the Shadow Child, is a major character who first appeared in the Stitchwraith Stingers as a ghost inside the Stitchwraith.  He is the main antagonist of The Man in Room 1280, the third story in Fazbear…",
       "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583859",
-      "title": "Wooden Puppets",
-      "type": "edit",
-      "user": "Beans2017",
-      "comment": "The “a” wasn’t in the link and it said “nine hours ago” in its place when viewing on fandom but not whilst editing, this could be a visual error though.",
-      "timestamp": "2027-01-01T10:43:44Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Wooden_Puppets",
-      "summary": "This page has no intro text yet — open it on the Fandom wiki to read the latest.",
-      "tag": "Wiki",
-      "ai": false
-    },
-    {
-      "id": "3583844",
-      "title": "Bonnie the Rabbit",
-      "type": "edit",
-      "user": "ViolettSmith",
-      "comment": "Reverted edits by [[Special:Contributions/RealisticLyrebird975|RealisticLyrebird975]] ([[User talk:RealisticLyrebird975|talk]]) to last revision by [[User:ViolettSmith|ViolettSmith]]",
-      "timestamp": "2027-01-01T02:58:42Z",
-      "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Bonnie_the_Rabbit",
-      "summary": "Bonnie the Rabbit is one of the four original animatronics of Freddy Fazbear's Pizza and a major antagonist in the Five Nights at Freddy's series.",
-      "tag": "Character",
       "ai": false
     }
   ]
